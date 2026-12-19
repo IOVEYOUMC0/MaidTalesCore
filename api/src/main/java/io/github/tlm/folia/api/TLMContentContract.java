@@ -12,7 +12,7 @@ public final class TLMContentContract {
     public static final String PLUGIN_NAME = "MaidTalesCore";
 
     /* 内容协议版本：A 与 B 必须一致，破坏性变更时递增。 */
-    public static final String PROTOCOL_VERSION = "1";
+    public static final String PROTOCOL_VERSION = "2";
 
     /* 协议版本文件名，位于 B 的 runtime 目录下。 */
     public static final String PROTOCOL_FILE = "protocol.txt";

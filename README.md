@@ -22,20 +22,41 @@
 1. 完整停服并备份世界、插件数据和自定义资源。
 2. 移出旧插件 JAR。将 `plugins/XiaoMengMaidLib/` 改名为 `plugins/MaidTalesCore/`，将 `plugins/XiaoMengMaid/` 改名为 `plugins/MaidTales/`。若目标目录已存在，先核对两份数据，避免覆盖。
 3. 保留 CraftEngine 和 BetterModel 中的 `touhou_little_maid` 目录、现有物品 ID、语言键和声音命名空间。若曾手动禁用附魔数据包，升级后核对 Paper 按新插件名注册的 `MaidTalesCore/maid_enchantments`。
-4. 放入同批新 JAR，完整重启并检查协议、模型、声音和附魔包日志。外部插件的依赖声明及按名称查询的调用改用新插件名。无需改动 Java 包名或协议版本。
+4. 放入同批新 JAR，完整重启并检查协议、模型、声音和附魔包日志。外部插件的依赖声明及按名称查询的调用改用新插件名。原有 Java 包名保持不变，协议文件由前置生成，请勿手动改写。
+
+## 附属接口
+
+从 `26.3.0-alpha.8` 起使用内容协议 2。本体与前置需要同批升级。前置提供共享类型、Molang 运行时和手办预览服务，本体启用后向 Bukkit 注册 [MaidService](paper-api/src/main/java/io/github/tlm/folia/api/paper/MaidService.java)。只安装前置时查询该服务会返回空值。
+
+只需工位、子命令、女仆快照和内置菜单的附属可以仅编译引用 `tlm-paper-api` 与 Paper API。运行时通过前置加载共享类，不要把接口打入附属 JAR。在附属的 `paper-plugin.yml` 中声明依赖。
+
+```yaml
+dependencies:
+  server:
+    MaidTalesCore: {load: BEFORE, required: true, join-classpath: true}
+    MaidTales: {load: BEFORE, required: true, join-classpath: false}
+```
+
+```java
+var service = Bukkit.getServicesManager().load(MaidService.class);
+if (service == null || !service.hasCapability("workstation")) return;
+var keys = service.workstationProviders();
+```
+
+在 `onEnable` 里取得服务，停用时调用 `service.unregisterAll(this)` 并丢弃引用。对工位的查询与存取必须在已加载方块的所属区域执行。模拟操作禁止改动库存，真实操作按返回数量结算。女仆视图为不可变快照，打开菜单时本体会重新检查实体、玩家、所有者和距离。手办预览服务会替换完整导入清单，只应由负责导入的本体在工作线程调用。
 
 ## 构建
 
 在 [MaidTalesCore 仓库](https://github.com/IOVEYOUMC0/MaidTalesCore) 根目录使用 JDK 25。Windows 将以下命令的 `sh gradlew` 换为 `.\gradlew.bat`。
 
 ```sh
-sh gradlew :tlm-folia-api:jar
+sh gradlew :tlm-folia-api:jar :tlm-paper-api:jar :molang:jar
 sh gradlew :plugin:jar
 sh gradlew check
 python -m unittest discover -s tools/tests
 ```
 
-- 仅编译共享接口时无需准备上游模组资源。Gradle 坐标保持为 `io.github.tlm.folia:tlm-folia-api`。插件成品内含接口类，本体只在编译期依赖接口。
+- 编译共享接口和运行时无需准备上游模组资源。Gradle 组为 `io.github.tlm.folia`，三个模块为纯 Java 接口 `tlm-folia-api`、Paper 接口 `tlm-paper-api` 和表达式运行时 `molang`。前置插件成品包含三者。
 - 构建前置 JAR 需要同级的 `TouhouLittleMaid-26.1-gizmo_fix_26.2` 原模组源码目录。也可用 `-PtlmSource=<模型包根目录>` 指向 [gradle.properties](gradle.properties) 中所示的 `touhou_little_maid-1.0.0` 目录，包含默认模型及 `assets/littlemaid_peco/sounds/maid/` 音频。成品位于 `plugin/build/libs/MaidTalesCore-<version>.jar`。
 - `check` 的模型清单验证还需 Python 和本体的 `tools/check_model_manifest.py`。支持与本体同级检出或放在本体的 `Reference/` 下，其他路径通过 `-PmaidTalesRoot=<本体仓库根目录>` 指定。
 - 协议和运行时路径见 [TLMContentContract](api/src/main/java/io/github/tlm/folia/api/TLMContentContract.java)。模型转换用法见 [转换器说明](converter/README.md)。
@@ -44,7 +65,7 @@ python -m unittest discover -s tools/tests
 
 | 组件 | 适用条件 |
 | --- | --- |
-| 源代码 | [GPL-2.0](LICENSE) |
+| 源代码，包括 api、paper-api 共享接口和 molang | [GPL-2.0](LICENSE) |
 | 上游转换素材 | [CC BY-NC-SA 4.0](LICENSE-ASSETS)，仅限非商业使用，须保留署名并按相同方式共享 |
 | 手绘 GUI 图片 | [保留所有权利](LICENSE-GUI-IMAGES)，仅允许随未修改的官方发行包整体再分发 |
 | 语音素材 | 同时受原作者授权条款约束，使用或分发前请核对 [第三方声明](THIRD-PARTY.md) |

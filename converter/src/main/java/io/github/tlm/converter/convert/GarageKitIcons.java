@@ -33,7 +33,7 @@ public final class GarageKitIcons {
     public record Previews(byte[] garage, byte[] maid) {}
 
     private static final int SIZE = 64;
-    private static final String FORMAT = "garage-kit-png-v2";
+    private static final String FORMAT = "garage-kit-png-v3";
     private static final int MAX_MODEL = 16 * 1024 * 1024;
     private static final int MAX_TEXTURE_BYTES = 16 * 1024 * 1024;
     private static final int MAX_PIXELS = 16 * 1024 * 1024;

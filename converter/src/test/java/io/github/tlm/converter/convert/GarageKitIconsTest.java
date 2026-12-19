@@ -10,15 +10,29 @@ import java.awt.image.BufferedImage;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Arrays;
 import java.util.Base64;
+import java.util.Set;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 final class GarageKitIconsTest {
     private static final Path BASE = Path.of("../plugin/src/main/resources/models/tlm_block_garage_kit.bbmodel");
+
+    @Test
+    void previewEvaluatesAngleConversionsInIdleScale() throws IOException {
+        var animation = """
+                {"animations":{"idle":{"bones":{
+                  "visible":{"scale":["math.to_deg(math.pi / 2)","math.to_rad(180)",1]},
+                  "hidden":{"scale":"math.to_deg(math.to_rad(-45)) == -45 ? 0 : 1"}
+                }}}}
+                """;
+        assertEquals(Set.of("hidden"), GarageKitVisibility.hidden(
+                new JsonObject(), animation.getBytes(StandardCharsets.UTF_8)));
+    }
 
     @Test
     void menuProjectionContainsOnlyMaidPixelsAndMatchesBuildOutput(@TempDir Path root) throws IOException {

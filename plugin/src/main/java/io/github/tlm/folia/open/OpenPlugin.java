@@ -1,11 +1,15 @@
 package io.github.tlm.folia.open;
 
 import io.github.tlm.folia.api.BoardGame;
+import io.github.tlm.folia.api.GarageKitPreviewService;
 import io.github.tlm.folia.open.board.MobileChessGame;
 import io.github.tlm.folia.open.board.XqwlightGame;
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
+
+import java.io.IOException;
+import java.util.Map;
 
 /**
  * MaidTalesCore 前置（B）。
@@ -22,15 +26,36 @@ import org.bukkit.plugin.java.JavaPlugin;
  */
 public final class OpenPlugin extends JavaPlugin {
 
-    private volatile ImportedGarageKitPreviews previews;
+    private final Object previewLock = new Object();
+    private volatile GarageKitPreviewService previews;
 
-    /** OpenBridge 在模型提交后提供清单 JSON 和包内相对路径。返回使用默认预览的模型数。 */
-    public int refreshGarageKitPreviews(java.util.Map<String, String> sources) throws java.io.IOException {
-        if (previews == null || !isEnabled()) throw new java.io.IOException("Garage kit previews unavailable");
-        var result = previews.refresh(sources);
-        getLogger().info("[手办] 导入图标生成 " + result.rendered()
-                + "，缓存命中 " + result.cached() + "，回退 " + result.failed());
-        return result.failed();
+    /** 兼容原有直接调用入口。新调用方通过 ServicesManager 获取当前服务。 */
+    public int refreshGarageKitPreviews(Map<String, String> sources) throws IOException {
+        GarageKitPreviewService service = previews;
+        if (service == null) throw new IOException("Garage kit previews unavailable");
+        return service.refresh(sources);
+    }
+
+    private final class PreviewSession implements GarageKitPreviewService {
+        private final ImportedGarageKitPreviews renderer =
+                new ImportedGarageKitPreviews(getDataFolder().toPath(), getLogger());
+
+        private void requireActive() throws IOException {
+            if (previews != this || !isEnabled()) throw new IOException("Garage kit previews unavailable");
+        }
+
+        @Override
+        public int refresh(Map<String, String> sources) throws IOException {
+            // 停服线程只撤销入口。已开始的发布可以收尾，排队的旧请求不能跨启用周期写文件。
+            synchronized (previewLock) {
+                requireActive();
+                var result = renderer.refresh(sources);
+                requireActive();
+                getLogger().info("[手办] 导入图标生成 " + result.rendered()
+                        + "，缓存命中 " + result.cached() + "，回退 " + result.failed());
+                return result.failed();
+            }
+        }
     }
 
     @Override
@@ -44,7 +69,8 @@ public final class OpenPlugin extends JavaPlugin {
         MobileChessGame mobile = new MobileChessGame();
         var services = getServer().getServicesManager();
         if (installed) {
-            previews = new ImportedGarageKitPreviews(getDataFolder().toPath(), getLogger());
+            previews = new PreviewSession();
+            services.register(GarageKitPreviewService.class, previews, this, ServicePriority.Normal);
         }
         services.register(BoardGame.class, xqwlight, this, ServicePriority.Normal);
         services.register(BoardGame.class, mobile, this, ServicePriority.Normal);
@@ -64,5 +90,12 @@ public final class OpenPlugin extends JavaPlugin {
             getLogger().info("已启用开源内容包（协议 " + io.github.tlm.folia.api.TLMContentContract.PROTOCOL_VERSION + "）");
         }
         getLogger().info("已注册棋类服务：" + xqwlight.id() + " / " + mobile.id());
+    }
+
+    @Override
+    public void onDisable() {
+        GarageKitPreviewService service = previews;
+        previews = null;
+        if (service != null) getServer().getServicesManager().unregister(GarageKitPreviewService.class, service);
     }
 }

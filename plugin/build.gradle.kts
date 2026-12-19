@@ -17,22 +17,22 @@ dependencies {
     // 只做「释放文件 + 注册服务 + 纯 Java 棋类实现」，不需要 NMS / paperweight
     compileOnly("io.papermc.paper:paper-api:${property("paperApiVersion")}")
     implementation(project(":tlm-folia-api"))
+    implementation(project(":tlm-paper-api"))
+    implementation(project(":molang"))
     testImplementation("org.joml:joml:1.10.8") { isTransitive = false }
     testImplementation("org.junit.jupiter:junit-jupiter:5.12.2")
     testImplementation("com.google.code.gson:gson:2.14.0")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.12.2")
 }
 
-// 只复用手办投影器和它的表达式解析器。私有包名避免与 A 的 Molang 类在插件间交叉加载。
+// 只取手办投影器，表达式求值直接使用共享 Molang 模块。
 val previewSources = tasks.register<Sync>("previewSources") {
     from(rootProject.file("converter/src/main/java/io/github/tlm/converter/convert")) {
         include("GarageKitIcons.java", "GarageKitVisibility.java")
     }
-    from(rootProject.file("molang/src/main/java/io/github/tlm/molang")) { into("molang") }
     filteringCharset = "UTF-8"
     filter { line: String ->
         line.replace("io.github.tlm.converter.convert", "io.github.tlm.folia.open.preview")
-            .replace("io.github.tlm.molang", "io.github.tlm.folia.open.preview.molang")
     }
     into(layout.buildDirectory.dir("generated/sources/preview"))
 }
@@ -56,10 +56,12 @@ tasks.test {
 
 tasks.jar {
     archiveBaseName = "MaidTalesCore"
-    // Paper 插件不会自动加载 implementation 依赖，把 :api 的类并进插件 jar（单点携带）
-    val apiJar = project(":tlm-folia-api").tasks.named<Jar>("jar")
-    dependsOn(apiJar)
-    from(apiJar.map { zipTree(it.archiveFile) }) { exclude("META-INF/**") }
+    // 所有调用方通过前置加载同一个类定义。
+    for (module in listOf(":tlm-folia-api", ":tlm-paper-api", ":molang")) {
+        val shared = project(module).tasks.named<Jar>("jar")
+        dependsOn(shared)
+        from(shared.map { zipTree(it.archiveFile) }) { exclude("META-INF/**") }
+    }
 }
 
 /*

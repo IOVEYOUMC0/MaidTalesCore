@@ -9,10 +9,10 @@
     1. 不得含任何资产产物：content/、models/、runtime/、assets/touhou_little_maid/book/、altar/
     2. 不得含 *.bbmodel / gecko/ / tlm_models.json（jar 根）
     3. 不得含 GPL 引擎类：io/github/tlm/folia/game/xqwlight|chess/
-    4. 不得含 api 类（单点携带在 B）：io/github/tlm/folia/api/
+    4. 共享 API 及 Molang 运行时仅由 B 携带
   B 的 jar
     5. 必须含 LICENSE / LICENSE-ASSETS / THIRD-PARTY.md（META-INF 下）
-    6. 必须含 content/、models/、runtime/、BOOK.DAT、api 类、两个引擎类
+    6. 必须含 content/、models/、runtime/、BOOK.DAT、api 类、两个引擎类和一份 Molang
   A 的源码（可选）
     7. 不得出现 xqwlight / folia.game.chess / CChessGame.INSTANCE 的引用
 退出码：0 = 全部通过；1 = 有违规。
@@ -36,6 +36,7 @@ FORBIDDEN_A_CLASS_PREFIXES = (
     "io/github/tlm/folia/game/xqwlight/",
     "io/github/tlm/folia/game/chess/",
     "io/github/tlm/folia/api/",
+    "io/github/tlm/molang/",
 )
 REQUIRED_B_ENTRIES = (
     "paper-plugin.yml",
@@ -49,6 +50,12 @@ REQUIRED_B_ENTRIES = (
     "assets/touhou_little_maid/book/cchess/BOOK.DAT",
     "assets/touhou_little_maid/book/wchess/BOOK.DAT",
     "io/github/tlm/folia/api/BoardGame.class",
+    "io/github/tlm/folia/api/GarageKitPreviewService.class",
+    "io/github/tlm/folia/api/paper/MaidService.class",
+    "io/github/tlm/molang/Expr.class",
+    "io/github/tlm/molang/MolangContext.class",
+    "io/github/tlm/molang/MolangParser.class",
+    "io/github/tlm/molang/MolangParser$MathCall.class",
     "io/github/tlm/folia/game/xqwlight/Position.class",
     "io/github/tlm/folia/game/chess/Position.class",
 )
@@ -70,7 +77,7 @@ def check_a_jar(path: Path) -> list[str]:
         if name.endswith(".bbmodel"):
             problems.append(f"A 含 bbmodel：{name}")
         if any(name.startswith(prefix) for prefix in FORBIDDEN_A_CLASS_PREFIXES):
-            problems.append(f"A 含 GPL/api 类：{name}")
+            problems.append(f"A 含前置专属类：{name}")
     return problems
 
 
@@ -79,8 +86,19 @@ def check_b_jar(path: Path) -> list[str]:
     with zipfile.ZipFile(path) as jar:
         names = jar.namelist()
     for required in REQUIRED_B_ENTRIES:
-        if not any(name == required or name.startswith(required) for name in names):
+        if required.endswith("/"):
+            found = any(name.startswith(required) and not name.endswith("/") for name in names)
+        else:
+            found = required in names
+        if not found:
             problems.append(f"B 缺少必需项：{required}")
+    seen = set()
+    for name in names:
+        if name.startswith("io/github/tlm/folia/open/preview/molang/") and name.endswith(".class"):
+            problems.append(f"B 含私有预览解析器副本：{name}")
+        if name.endswith(".class") and name in seen:
+            problems.append(f"B 存在重复类：{name}")
+        seen.add(name)
     return problems
 
 
@@ -112,7 +130,7 @@ def main() -> int:
         for problem in problems:
             print("  -", problem)
         return 1
-    print("审计通过：A 零资产/零 GPL/零 api 类；B 资产与声明齐全。")
+    print("审计通过：共享 API 和 Molang 仅随 B 分发，资产与声明齐全。")
     return 0
 
 

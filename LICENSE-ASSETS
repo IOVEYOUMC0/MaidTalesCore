@@ -67,7 +67,7 @@ converted asset portion covered by this file.
 
 5. Source code
 
-Source code in this repository (directories api, plugin, converter, and molang)
+Source code in this repository (directories api, paper-api, plugin, converter, and molang)
 is licensed under GPL-2.0. See the LICENSE file. Code and assets are licensed
 per component. The two licenses must not be merged or replaced by a single
 license for the whole repository.

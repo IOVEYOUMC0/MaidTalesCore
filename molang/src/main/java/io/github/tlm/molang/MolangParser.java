@@ -1,9 +1,12 @@
 package io.github.tlm.molang;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Random;
+import java.util.stream.Collectors;
 
 /**
  * Bedrock Molang 解析器，覆盖原模组 / YSM 动画实际用到的语法：
@@ -310,6 +313,20 @@ public final class MolangParser {
         return new Expr.Ref(path);
     }
 
+    private enum Builtin {
+        ABS, TO_RAD, TO_DEG, SIN, COS, ASIN, ACOS, ATAN, ATAN2, CLAMP, MIN, MAX,
+        FLOOR, CEIL, ROUND, TRUNC, SQRT, POW, EXP, LN, MOD, SIGN, LERP, LERPROTATE,
+        INVERSE_LERP, HERMITE_BLEND, MIN_ANGLE, RANDOM, RANDOM_INTEGER, DIE_ROLL, DIE_ROLL_INTEGER
+    }
+
+    private static final Map<String, Builtin> MATH = Arrays.stream(Builtin.values())
+            .collect(Collectors.toUnmodifiableMap(op -> op.name().toLowerCase(Locale.ROOT), op -> op));
+
+    /** 查询解析后的小写函数名，不含 {@code math.} 前缀。诊断与求值使用同一张表。 */
+    public static boolean supportsMath(String name) {
+        return MATH.containsKey(name);
+    }
+
     /** {@code math.*} 内置函数；三角函数参数为角度，与 Bedrock 一致。 */
     public record MathCall(String name, Expr[] args) implements Expr {
         @Override
@@ -317,37 +334,39 @@ public final class MolangParser {
             double a = this.args.length > 0 ? this.args[0].eval(ctx) : 0;
             double b = this.args.length > 1 ? this.args[1].eval(ctx) : 0;
             double c = this.args.length > 2 ? this.args[2].eval(ctx) : 0;
-            return switch (this.name) {
-                case "abs" -> Math.abs(a);
-                case "sin" -> Math.sin(Math.toRadians(a));
-                case "cos" -> Math.cos(Math.toRadians(a));
-                case "asin" -> Math.toDegrees(Math.asin(a));
-                case "acos" -> Math.toDegrees(Math.acos(a));
-                case "atan" -> Math.toDegrees(Math.atan(a));
-                case "atan2" -> Math.toDegrees(Math.atan2(a, b));
-                case "clamp" -> Math.max(b, Math.min(c, a));
-                case "min" -> Math.min(a, b);
-                case "max" -> Math.max(a, b);
-                case "floor" -> Math.floor(a);
-                case "ceil" -> Math.ceil(a);
-                case "round" -> Math.round(a);
-                case "trunc" -> (double) (long) a;
-                case "sqrt" -> Math.sqrt(a);
-                case "pow" -> Math.pow(a, b);
-                case "exp" -> Math.exp(a);
-                case "ln" -> Math.log(a);
-                case "mod" -> b == 0 ? 0 : a % b;
-                case "sign" -> Math.signum(a);
-                case "lerp" -> a + (b - a) * c;
-                case "lerprotate" -> a + wrapDegrees(b - a) * c;
-                case "inverse_lerp" -> b == a ? 0 : (c - a) / (b - a);
-                case "hermite_blend" -> 3 * a * a - 2 * a * a * a;
-                case "min_angle" -> wrapDegrees(a);
-                case "random" -> a + RANDOM.nextDouble() * (b - a);
-                case "random_integer" -> Math.floor(a + RANDOM.nextDouble() * (Math.floor(b) - Math.floor(a) + 1));
-                case "die_roll" -> dieRoll(a, b, c, false);
-                case "die_roll_integer" -> dieRoll(a, b, c, true);
-                default -> 0;
+            return switch (MATH.get(this.name)) {
+                case ABS -> Math.abs(a);
+                case TO_RAD -> Math.toRadians(a);
+                case TO_DEG -> Math.toDegrees(a);
+                case SIN -> Math.sin(Math.toRadians(a));
+                case COS -> Math.cos(Math.toRadians(a));
+                case ASIN -> Math.toDegrees(Math.asin(a));
+                case ACOS -> Math.toDegrees(Math.acos(a));
+                case ATAN -> Math.toDegrees(Math.atan(a));
+                case ATAN2 -> Math.toDegrees(Math.atan2(a, b));
+                case CLAMP -> Math.max(b, Math.min(c, a));
+                case MIN -> Math.min(a, b);
+                case MAX -> Math.max(a, b);
+                case FLOOR -> Math.floor(a);
+                case CEIL -> Math.ceil(a);
+                case ROUND -> Math.round(a);
+                case TRUNC -> (double) (long) a;
+                case SQRT -> Math.sqrt(a);
+                case POW -> Math.pow(a, b);
+                case EXP -> Math.exp(a);
+                case LN -> Math.log(a);
+                case MOD -> b == 0 ? 0 : a % b;
+                case SIGN -> Math.signum(a);
+                case LERP -> a + (b - a) * c;
+                case LERPROTATE -> a + wrapDegrees(b - a) * c;
+                case INVERSE_LERP -> b == a ? 0 : (c - a) / (b - a);
+                case HERMITE_BLEND -> 3 * a * a - 2 * a * a * a;
+                case MIN_ANGLE -> wrapDegrees(a);
+                case RANDOM -> a + RANDOM.nextDouble() * (b - a);
+                case RANDOM_INTEGER -> Math.floor(a + RANDOM.nextDouble() * (Math.floor(b) - Math.floor(a) + 1));
+                case DIE_ROLL -> dieRoll(a, b, c, false);
+                case DIE_ROLL_INTEGER -> dieRoll(a, b, c, true);
+                case null -> 0;
             };
         }
 
