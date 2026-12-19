@@ -1,0 +1,20 @@
+name: MaidTalesCore
+version: '${version}'
+main: io.github.tlm.folia.open.OpenPlugin
+# Enchantment datapacks must be discovered before registry build (DATAPACK_DISCOVERY); onEnable is too late.
+bootstrapper: io.github.tlm.folia.open.MaidEnchantmentBootstrap
+load: STARTUP
+api-version: '${apiVersion}'
+description: Shared API, assets and board game services for MaidTales (based on Touhou Little Maid)
+website: https://github.com/IOVEYOUMC0/MaidTalesCore
+authors: [TartaricAcid, Snownee]
+folia-supported: true
+
+dependencies:
+  server:
+    CraftEngine:
+      load: BEFORE
+      required: true
+    BetterModel:
+      load: BEFORE
+      required: true

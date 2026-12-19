@@ -1,0 +1,42 @@
+{
+  "item.touhou_little_maid.crafting_table_backpack.tip": {
+    "en_us": "Expands the maid inventory to 18 slots and provides a portable crafting table.",
+    "zh_cn": "将女仆的背包拓展到 18 格，同时提供一个便携式的合成台。"
+  },
+  "item.touhou_little_maid.ender_chest_backpack.tip": {
+    "en_us": "Expands the maid inventory to 18 slots and provides a portable ender chest.",
+    "zh_cn": "将女仆的背包拓展到 18 格，同时提供一个便携式的末影箱。"
+  },
+  "item.touhou_little_maid.furnace_backpack.tip": {
+    "en_us": "Expands the maid inventory to 18 slots and provides a portable furnace.",
+    "zh_cn": "将女仆的背包拓展到 18 格，同时提供一个便携式的熔炉。"
+  },
+  "item.touhou_little_maid.tank_backpack.tip": {
+    "en_us": "Expands the maid inventory to 18 slots and provides a portable tank.",
+    "zh_cn": "将女仆的背包拓展到 18 格，同时提供一个便携式的储罐。"
+  },
+  "item.touhou_little_maid.memorizable_gensokyo": {
+    "en_us": "Gensokyo Guide",
+    "zh_cn": "幻想乡指南"
+  },
+  "item.touhou_little_maid.spawn_lightning_bolt": {
+    "en_us": "Lightning",
+    "zh_cn": "闪电"
+  },
+  "item.touhou_little_maid.reborn_maid": {
+    "en_us": "Reborn Maid",
+    "zh_cn": "重生女仆"
+  },
+  "item.touhou_little_maid.spawn_box": {
+    "en_us": "Spawn Box",
+    "zh_cn": "刷怪箱"
+  },
+  "tooltips.touhou_little_maid.smart_slab.maid_name.unknown_line": {
+    "en_us": "Maid Name: Unknown",
+    "zh_cn": "女仆名称：未知"
+  },
+  "tooltips.touhou_little_maid.scarecrow.desc.default_range": {
+    "en_us": "When placed on the ground, it prevents fairy maids from spawning in a 48x48 square area.",
+    "zh_cn": "放置在地上，可以阻止女仆妖精在48x48方形范围内生成"
+  }
+}

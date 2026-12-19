@@ -1,0 +1,821 @@
+items:
+  touhou_little_maid:snack_cabinet:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.snack_cabinet>"
+      lore:
+        - "<!i><gray><lang:block.touhou_little_maid.snack_cabinet.tip></gray>"
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/snack_cabinet
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/snack_cabinet_in_hand
+    behavior:
+      type: block_item
+      block:
+        loot:
+          template: default:loot_table/self
+        settings:
+          hardness: 2.5
+          resistance: 2.5
+          push_reaction: immoveable
+          is_suffocating: true
+          is_redstone_conductor: true
+          instrument: bass
+          tags:
+            - minecraft:mineable/axe
+          sounds:
+            break: minecraft:block.wood.break
+            place: minecraft:block.wood.place
+            hit: minecraft:block.wood.hit
+            step: minecraft:block.wood.step
+            fall: minecraft:block.wood.fall
+        behaviors:
+          -
+            type: touhou_little_maid:snack_cabinet
+            rows: 3
+            title: "<lang:block.touhou_little_maid.snack_cabinet>"
+            data-key: touhou_little_maid:snack_cabinet
+            allow-input: true
+            allow-output: true
+            has-signal: true
+            sounds:
+              open: minecraft:block.barrel.open
+              close: minecraft:block.barrel.close
+          -
+            type: touhou_little_maid:snack_stand
+        states:
+          properties:
+            facing:
+              type: "4-direction"
+              default: north
+            cover:
+              type: string
+              values:
+                - none
+                - half
+                - full
+              default: none
+          appearances:
+            north-none:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 0
+            north-half:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 0
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_half_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: 0
+            north-full:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 0
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_full_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: 0
+            east-none:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 90
+            east-half:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 90
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_half_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -90
+            east-full:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 90
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_full_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -90
+            south-none:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 180
+            south-half:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 180
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_half_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -180
+            south-full:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 180
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_full_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -180
+            west-none:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 270
+            west-half:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 270
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_half_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -270
+            west-full:
+              auto_state: note_block
+              model:
+                path: touhou_little_maid:block/snack_cabinet
+                "y": 270
+              entity_renderer:
+                type: item_display
+                item: touhou_little_maid:snack_cabinet_full_display
+                position: "0.5,1.5,0.5"
+                display_context: none
+                yaw: -270
+          variants:
+            "facing=north,cover=none":
+              appearance: north-none
+            "facing=north,cover=half":
+              appearance: north-half
+            "facing=north,cover=full":
+              appearance: north-full
+            "facing=east,cover=none":
+              appearance: east-none
+            "facing=east,cover=half":
+              appearance: east-half
+            "facing=east,cover=full":
+              appearance: east-full
+            "facing=south,cover=none":
+              appearance: south-none
+            "facing=south,cover=half":
+              appearance: south-half
+            "facing=south,cover=full":
+              appearance: south-full
+            "facing=west,cover=none":
+              appearance: west-none
+            "facing=west,cover=half":
+              appearance: west-half
+            "facing=west,cover=full":
+              appearance: west-full
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:pink_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.pink_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/pink_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:white_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.white_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/white_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:black_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.black_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/black_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:yellow_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.yellow_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/yellow_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:blue_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.blue_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/blue_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:green_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.green_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/green_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+  touhou_little_maid:purple_maid_bed:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.purple_maid_bed>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/purple_maid_bed
+    settings:
+      tags:
+        - touhou_little_maid:maid_bed
+        - touhou_little_maid:maid
+    behavior:
+      type: touhou_little_maid:maid_bed_item
+blocks:
+  touhou_little_maid:pink_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_pink_maid_bed
+              position: "0.5,0,1.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_pink_maid_bed
+              position: "-0.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_pink_maid_bed
+              position: "0.5,0,-0.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_pink_maid_bed
+              position: "1.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:white_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_white_maid_bed
+              position: "0.5,0,2.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_white_maid_bed
+              position: "-1.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_white_maid_bed
+              position: "0.5,0,-1.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_white_maid_bed
+              position: "2.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:black_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_black_maid_bed
+              position: "0.5,0,2.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_black_maid_bed
+              position: "-1.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_black_maid_bed
+              position: "0.5,0,-1.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_black_maid_bed
+              position: "2.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:yellow_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_yellow_maid_bed
+              position: "0.5,0,2.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_yellow_maid_bed
+              position: "-1.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_yellow_maid_bed
+              position: "0.5,0,-1.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_yellow_maid_bed
+              position: "2.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:blue_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_blue_maid_bed
+              position: "0.5,0,1.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_blue_maid_bed
+              position: "-0.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_blue_maid_bed
+              position: "0.5,0,-0.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_blue_maid_bed
+              position: "1.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:green_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_green_maid_bed
+              position: "0.5,0,2.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_green_maid_bed
+              position: "-1.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_green_maid_bed
+              position: "0.5,0,-1.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_green_maid_bed
+              position: "2.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+  touhou_little_maid:purple_maid_bed:
+    settings:
+      hardness: 0.2
+      resistance: 0.2
+      is_suffocating: false
+      is_redstone_conductor: false
+      push_reaction: block
+      support_shape: cobweb
+    loot:
+      template: default:loot_table/self
+    behavior:
+      type: touhou_little_maid:maid_bed
+    entity_culling:
+      aabb_expansion: 1.5
+    states:
+      properties:
+        facing:
+          type: horizontal_direction
+        part:
+          type: string
+          values:
+            - foot
+            - head
+      appearances:
+        foot:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+        north:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_purple_maid_bed
+              position: "0.5,0,2.5"
+              yaw: 0
+        east:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_purple_maid_bed
+              position: "-1.5,0,0.5"
+              yaw: 90
+        south:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_purple_maid_bed
+              position: "0.5,0,-1.5"
+              yaw: 180
+        west:
+          state: "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]"
+          transparent: true
+          entity_renderer:
+            -
+              type: better_model
+              model: tlm_block_purple_maid_bed
+              position: "2.5,0,0.5"
+              yaw: 270
+      variants:
+        part=foot:
+          appearance: foot
+        "facing=north,part=head":
+          appearance: north
+        "facing=east,part=head":
+          appearance: east
+        "facing=south,part=head":
+          appearance: south
+        "facing=west,part=head":
+          appearance: west
+block_state_mappings:
+  "minecraft:soul_campfire[facing=south,lit=false,signal_fire=true,waterlogged=false]": "minecraft:soul_campfire[facing=south,lit=false,signal_fire=false,waterlogged=false]"

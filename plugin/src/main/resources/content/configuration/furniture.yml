@@ -1,0 +1,5546 @@
+items:
+  touhou_little_maid:gomoku:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.gomoku>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/gomoku
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:gomoku
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_gomoku
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                scale: 2,0.125
+                position: 0,0,0
+                blocks_building: true
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                direction: north
+                position: 0.5,-0.9,-0.5
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                direction: north
+                position: -0.5,-0.9,-0.5
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: shulker
+                scale: 0.3
+                position: -1.22,-0.05,-0.655
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: interaction
+                scale: 0.35,0.3
+                position: -1.22,0,-0.655
+                blocks_building: true
+                interactive: true
+              - type: shulker
+                scale: 0.3
+                position: 1.22,-0.05,0.655
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: interaction
+                scale: 0.35,0.3
+                position: 1.22,0,0.655
+                blocks_building: true
+                interactive: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:gomoku
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Gomoku
+            chair: false
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 2.2
+          - type: touhou_little_maid:board
+            game: gomoku
+            columns: 15
+            rows: 15
+            spacing: 0.1316
+            click_window: 0.07
+            surface_y: 0.11
+            piece_size: 0.11
+            origin_x: -0.9212
+            origin_z: -0.9212
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:cchess:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.cchess>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/cchess
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:cchess
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_cchess
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                scale: 3,0.125
+                position: 0,0,0
+                blocks_building: true
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                scale: 1.5
+                direction: north
+                position: 0.75,-1.35,-0.75
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                scale: 1.5
+                direction: north
+                position: -0.75,-1.35,-0.75
+                blocks_building: false
+                interactive: true
+                invisible: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:cchess
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Gomoku
+            chair: false
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 2.2
+          - type: touhou_little_maid:board
+            game: cchess
+            columns: 9
+            rows: 10
+            spacing: 0.304
+            click_window: 0.1617021276595745
+            surface_y: 0.128125
+            piece_size: 0.26
+            origin_x: -1.216
+            origin_z: -1.3679999999999999
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:wchess:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.wchess>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/wchess
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:wchess
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_wchess
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                scale: 3,0.125
+                position: 0,0,0
+                blocks_building: true
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                scale: 1.5
+                direction: north
+                position: 0.75,-1.35,-0.75
+                blocks_building: false
+                interactive: true
+                invisible: true
+              - type: shulker
+                peek: 100
+                scale: 1.5
+                direction: north
+                position: -0.75,-1.35,-0.75
+                blocks_building: false
+                interactive: true
+                invisible: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:wchess
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Gomoku
+            chair: false
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 2.2
+          - type: touhou_little_maid:board
+            game: wchess
+            columns: 8
+            rows: 8
+            spacing: 0.25
+            click_window: 0.13297872340425534
+            surface_y: 0.125
+            piece_size: 0.19
+            origin_x: -0.875
+            origin_z: -0.875
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:keyboard:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.keyboard>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/keyboard
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:keyboard
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_keyboard
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 0.625
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: interaction
+                position: "0,0.625,0"
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                can_use_item_on: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:keyboard
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Keyboard
+            chair: false
+            height: 0.625
+            y_rot: 0.0
+            seat_out: 0.0
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:bookshelf:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.bookshelf>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/bookshelf
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:bookshelf
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_bookshelf
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 0.875
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: interaction
+                position: "0,0.375,0"
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                can_use_item_on: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:bookshelf
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Bookshelf
+            chair: false
+            height: 0.375
+            y_rot: -90.0
+            seat_out: 0.0
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:computer:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.computer>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/computer
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:computer
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_computer
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: interaction
+                position: "0,1.0,0"
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                can_use_item_on: true
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:computer
+        behaviors:
+          - type: touhou_little_maid:seat
+            joy_type: Computer
+            chair: false
+            height: 1.0
+            y_rot: 180.0
+            seat_out: 0.0
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:picnic_basket:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.picnic_basket>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/picnic_basket
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/picnic_basket_in_hand
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:picnic_basket
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_picnic_basket
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "-1.123,0.0,-1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-1.123,0.0,0.0"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-1.123,0.0,1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,-1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,0.0"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.186,0.0,-1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.186,0.0,0.0"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.186,0.0,1.155"
+                scale: 1.155
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:picnic_basket
+        behaviors:
+          - type: touhou_little_maid:seat
+            chair: false
+            height: 0.3
+            y_rot: 0.0
+            seat_out: 0.0
+    settings:
+      tags:
+        - touhou_little_maid:game
+  touhou_little_maid:maid_beacon:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.maid_beacon>"
+      components:
+        minecraft:max_stack_size: 1
+      attribute_modifiers:
+        -
+          type: minecraft:attack_damage
+          id: minecraft:base_attack_damage
+          slot: mainhand
+          amount: 3.0
+          operation: add_value
+        -
+          type: minecraft:attack_speed
+          id: minecraft:base_attack_speed
+          slot: mainhand
+          amount: -3.2
+          operation: add_value
+      hide_tooltip:
+        - attribute_modifiers
+      lore:
+        - ""
+        - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+        - "<!i><dark_green>  4.0 <lang:attribute.name.attack_damage></dark_green>"
+        - "<!i><dark_green>  0.8 <lang:attribute.name.attack_speed></dark_green>"
+    updater:
+      "1":
+        type: apply_data
+        data:
+          attribute_modifiers:
+            -
+              type: minecraft:attack_damage
+              id: minecraft:base_attack_damage
+              slot: mainhand
+              amount: 3.0
+              operation: add_value
+            -
+              type: minecraft:attack_speed
+              id: minecraft:base_attack_speed
+              slot: mainhand
+              amount: -3.2
+              operation: add_value
+      "2":
+        type: apply_data
+        data:
+          hide_tooltip:
+            - attribute_modifiers
+          insert_lore:
+            position: TAIL
+            lore:
+              - ""
+              - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+              - "<!i><dark_green>  4.0 <lang:attribute.name.attack_damage></dark_green>"
+              - "<!i><dark_green>  0.8 <lang:attribute.name.attack_speed></dark_green>"
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/maid_beacon
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/maid_beacon_in_hand
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:maid_beacon
+        variants:
+          ground:
+            elements:
+              - item: touhou_little_maid:maid_beacon_down_display
+                translation: "0,0.5,0"
+              - item: touhou_little_maid:maid_beacon_up_display
+                translation: "0,1.5,0"
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,1.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:maid_beacon
+    settings:
+      tags:
+        - touhou_little_maid:furniture
+  touhou_little_maid:shrine:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.shrine>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/shrine
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:shrine
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_shrine
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "-0.359,0.0,0.0"
+                scale: 0.719
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.359,0.719,0.0"
+                scale: 0.719
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.359,0.0,0.0"
+                scale: 0.719
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.359,0.719,0.0"
+                scale: 0.719
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:shrine
+    settings:
+      tags:
+        - touhou_little_maid:furniture
+  touhou_little_maid:model_switcher:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.model_switcher>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><dark_red><lang:gui.touhou_little_maid.model_switcher.uuid.empty></dark_red>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_switcher
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:model_switcher
+        variants:
+          ground:
+            elements:
+              - item: touhou_little_maid:model_switcher_display
+                translation: "0,0.5,0"
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:model_switcher
+    settings:
+      tags:
+        - touhou_little_maid:furniture
+  touhou_little_maid:scarecrow:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.scarecrow>"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.scarecrow.desc.default_range></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/scarecrow
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:scarecrow
+        variants:
+          ground:
+            elements:
+              - item: touhou_little_maid:scarecrow_lower_display
+                translation: "0,0.5,0"
+              - item: touhou_little_maid:scarecrow_upper_display
+                translation: "0,1.5,0"
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,1.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:scarecrow
+    settings:
+      tags:
+        - touhou_little_maid:furniture
+  touhou_little_maid:geckolib_qingluka:
+    data:
+      item_name: "<!i>Geckolib Qingluka"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/geckolib_qingluka_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_geckolib__qingluka
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.018"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 艾利克斯
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_stage:
+    data:
+      item_name: "<!i>Next Update Model Stage"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_stage_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__stage
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.406,0.0,-0.331"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.406,0.0,0.669"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.594,0.0,-0.331"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.594,0.0,0.669"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 舞台
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_japanese_lottery_machine:
+    data:
+      item_name: "<!i>Next Update Model Japanese Lottery Machine"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_japanese_lottery_machine_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__japanese_lottery_machine
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.496,0.0,-0.359"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.496,0.0,0.641"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.504,0.0,-0.359"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.504,0.0,0.641"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 日式摇奖机
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_fishpond:
+    data:
+      item_name: "<!i>Next Update Model Fishpond"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_fishpond_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__fishpond
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-1.0,0.0,-0.75"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-1.0,0.0,0.25"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,-0.75"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.25"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 钓鱼池
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_mine:
+    data:
+      item_name: "<!i>Next Update Model Mine"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_mine_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__mine
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.594,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.594,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.406,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.406,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 矿井
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_logging_hut:
+    data:
+      item_name: "<!i>Next Update Model Logging Hut"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_logging_hut_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__logging_hut
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.0,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 木工小屋
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_kitchen:
+    data:
+      item_name: "<!i>Next Update Model Kitchen"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_kitchen_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__kitchen
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.403,0.0,-0.572"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.403,0.0,0.428"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.597,0.0,-0.572"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.597,0.0,0.428"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 厨房
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_dining_table_default:
+    data:
+      item_name: "<!i>Next Update Model Dining Table Default"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_dining_table_default_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__dining_table_default
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.043,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.043,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 餐桌
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_dining_table_spring:
+    data:
+      item_name: "<!i>Next Update Model Dining Table Spring"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_dining_table_spring_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__dining_table_spring
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.043,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.043,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 餐桌
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_dining_table_summer:
+    data:
+      item_name: "<!i>Next Update Model Dining Table Summer"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_dining_table_summer_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__dining_table_summer
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.043,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.043,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 餐桌
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_dining_table_autumn:
+    data:
+      item_name: "<!i>Next Update Model Dining Table Autumn"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_dining_table_autumn_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__dining_table_autumn
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.043,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.043,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 餐桌
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_dining_table_winter:
+    data:
+      item_name: "<!i>Next Update Model Dining Table Winter"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_dining_table_winter_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__dining_table_winter
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.043,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.043,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,-0.844"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.957,0.0,0.156"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 餐桌
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_cumin_lamb_chop:
+    data:
+      item_name: "<!i>Next Update Model Cumin Lamb Chop"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_cumin_lamb_chop_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__cumin_lamb_chop
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.281,0.0,0.0"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.219,0.0,0.0"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 孜然羊排
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_hot_spring:
+    data:
+      item_name: "<!i>Next Update Model Hot Spring"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_hot_spring_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__hot_spring
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "1.0,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 温泉
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_picnic_cloth:
+    data:
+      item_name: "<!i>Next Update Model Picnic Cloth"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_picnic_cloth_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__picnic_cloth
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.086,0.031,-0.178"
+                scale: 0.672
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.086,0.031,0.494"
+                scale: 0.672
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.758,0.031,-0.178"
+                scale: 0.672
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.758,0.031,0.494"
+                scale: 0.672
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 野餐布
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_elite_slime:
+    data:
+      item_name: "<!i>Next Update Model Elite Slime"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_elite_slime_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__elite_slime
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 精灵史莱姆
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_slime:
+    data:
+      item_name: "<!i>Next Update Model Slime"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_slime_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__slime
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 0.813
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 史莱姆
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_flip_phone:
+    data:
+      item_name: "<!i>Next Update Model Flip Phone"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_flip_phone_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__flip_phone
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.059,0.0,0.057"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 翻盖手机
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_fox_demon_statue:
+    data:
+      item_name: "<!i>Next Update Model Fox Demon Statue"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_fox_demon_statue_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__fox_demon_statue
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.039"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 狐妖雕像
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_fox_demon_statue_1:
+    data:
+      item_name: "<!i>Next Update Model Fox Demon Statue 1"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_fox_demon_statue_1_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__fox_demon_statue_1
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.039"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 狐妖雕像
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_bathroom:
+    data:
+      item_name: "<!i>Next Update Model Bathroom"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_bathroom_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__bathroom
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,-0.187"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.813"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 厕所
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_backpack:
+    data:
+      item_name: "<!i>Next Update Model Backpack"
+      lore:
+        - ""
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_backpack_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__backpack
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,-0.328"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 背篓
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_cabinet:
+    data:
+      item_name: "<!i>Next Update Model Cabinet"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_cabinet_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__cabinet
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 手办柜
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_single_bed:
+    data:
+      item_name: "<!i>Next Update Model Single Bed"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_single_bed_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__single_bed
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 单人床
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_double_bed:
+    data:
+      item_name: "<!i>Next Update Model Double Bed"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_double_bed_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__double_bed
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-1.0,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-1.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 双人床
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_shrine:
+    data:
+      item_name: "<!i>Next Update Model Shrine"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_shrine_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__shrine
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.188,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.188,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.188,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.188,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 神社
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_3d_printer:
+    data:
+      item_name: "<!i>Next Update Model 3d Printer"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_3d_printer_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__3d_printer
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.625,0.0,0.091"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.375,0.0,0.091"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "3D 打印机"
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_doorbell_ground:
+    data:
+      item_name: "<!i>Next Update Model Doorbell Ground"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_doorbell_ground_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__doorbell_ground
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,-0.053"
+                scale: 0.843
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "门铃（地面）"
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_doorbell_wall:
+    data:
+      item_name: "<!i>Next Update Model Doorbell Wall"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_doorbell_wall_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__doorbell_wall
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.125,-0.234"
+                scale: 0.75
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "门铃（墙壁）"
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:next_update_model_exchange_machine:
+    data:
+      item_name: "<!i>Next Update Model Exchange Machine"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/next_update_model_exchange_machine_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_next_update_model__exchange_machine
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.0,0.102"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.102"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 兑换机
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:cushion:
+    data:
+      item_name: "<!i>Cushion"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/cushion_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__cushion
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.188,0"
+              - type: shulker
+                position: "-0.25,0.0,-0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.25,0.0,0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.25,0.0,-0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.25,0.0,0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 坐垫
+            chair: true
+            height: 0.188
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:class_desk:
+    data:
+      item_name: "<!i>Class Desk"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/class_desk_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__class_desk
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.938,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 课桌
+            chair: true
+            height: 0.938
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:class_chair:
+    data:
+      item_name: "<!i>Class Chair"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/class_chair_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__class_chair
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.375,0"
+              - type: shulker
+                position: "-0.5,0.0,0.075"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.075"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 课椅
+            chair: true
+            height: 0.375
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:kotatsu:
+    data:
+      item_name: "<!i>Kotatsu"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kotatsu_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__kotatsu
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.813,0"
+              - type: shulker
+                position: "-0.094,0.0,-0.937"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.094,0.0,0.063"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.906,0.0,-0.937"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.906,0.0,0.063"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 被炉
+            chair: true
+            height: 0.813
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:play_station:
+    data:
+      item_name: "<!i>Play Station"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/play_station_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__play_station
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.063,0"
+              - type: shulker
+                position: "-0.172,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.172,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 游戏机
+            chair: true
+            height: 0.063
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:tall_stool:
+    data:
+      item_name: "<!i>Tall Stool"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/tall_stool_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__tall_stool
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.938,0"
+              - type: shulker
+                position: "-0.001,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 高脚凳
+            chair: true
+            height: 0.938
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:low_stool:
+    data:
+      item_name: "<!i>Low Stool"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/low_stool_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__low_stool
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.5,0"
+              - type: shulker
+                position: "-0.001,0.0,0.0"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 低脚凳
+            chair: true
+            height: 0.5
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:barbecue_booth:
+    data:
+      item_name: "<!i>Barbecue Booth"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/barbecue_booth_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__barbecue_booth
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,1.0,0"
+              - type: shulker
+                position: "-0.453,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.453,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.547,0.0,-1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.547,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 烧烤摊
+            chair: true
+            height: 1.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:barbecue_booth_2:
+    data:
+      item_name: "<!i>Barbecue Booth 2"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/barbecue_booth_2_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__barbecue_booth_2
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.125,0"
+              - type: shulker
+                position: "-0.453,0.0,-0.234"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.453,0.0,0.766"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.547,0.0,-0.234"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.547,0.0,0.766"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 烧烤摊
+            chair: true
+            height: 0.125
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:long_stool:
+    data:
+      item_name: "<!i>Long Stool"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/long_stool_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__long_stool
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "0.031,0.0,-0.555"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,-0.055"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,0.445"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 长条凳
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:square_table:
+    data:
+      item_name: "<!i>Square Table"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/square_table_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__square_table
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.938,0"
+              - type: shulker
+                position: "-0.062,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.062,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.938,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.938,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 八仙桌
+            chair: true
+            height: 0.938
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:mahjong_table:
+    data:
+      item_name: "<!i>Mahjong Table"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/mahjong_table_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__mahjong_table
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.938,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 麻将桌
+            chair: true
+            height: 0.938
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:beach_chair:
+    data:
+      item_name: "<!i>Beach Chair"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/beach_chair_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__beach_chair
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.313,0"
+              - type: shulker
+                position: "0.0,0.0,-0.031"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 沙滩椅
+            chair: true
+            height: 0.313
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:parasol:
+    data:
+      item_name: "<!i>Parasol"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/parasol_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__parasol
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.969,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.969,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.031,0.0,1.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 遮阳伞
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:water_wheel:
+    data:
+      item_name: "<!i>Water Wheel"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/water_wheel_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__water_wheel
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.188,0"
+              - type: shulker
+                position: "-0.469,0.0,-0.664"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.469,0.0,0.336"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.531,0.0,-0.664"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.531,0.0,0.336"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 水车
+            chair: true
+            height: 0.188
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:saisen_bako:
+    data:
+      item_name: "<!i>Saisen Bako"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/saisen_bako_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__saisen_bako
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,1.063,0"
+              - type: shulker
+                position: "-0.5,0.063,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.063,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 赛钱箱
+            chair: true
+            height: 1.063
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:well:
+    data:
+      item_name: "<!i>Well"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/well_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__well
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "-0.053,0.0,-0.639"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.053,0.0,0.361"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 惊鹿
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:torii:
+    data:
+      item_name: "<!i>Torii"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/torii_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__torii
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 鸟居
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:torii_2:
+    data:
+      item_name: "<!i>Torii 2"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/torii_2_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__torii_2
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 鸟居
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:torii_3:
+    data:
+      item_name: "<!i>Torii 3"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/torii_3_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__torii_3
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.5"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 鸟居
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:ema:
+    data:
+      item_name: "<!i>Ema"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/ema_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__ema
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.078"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.078"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 绘马墙
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:anti_collision_bucket:
+    data:
+      item_name: "<!i>Anti Collision Bucket"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/anti_collision_bucket_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__anti_collision_bucket
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.875,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 0.938
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 防撞桶
+            chair: true
+            height: 0.875
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:park_bench:
+    data:
+      item_name: "<!i>Park Bench"
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/park_bench_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__park_bench
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.438,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.021"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.979"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.021"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.979"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 公园长椅
+            chair: true
+            height: 0.438
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:rinnosuke_children_toys:
+    data:
+      item_name: "<!i>Rinnosuke Children Toys"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/rinnosuke_children_toys_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__rinnosuke_children_toys
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.813,0"
+              - type: shulker
+                position: "0.0,0.0,0.27"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 霖之助牌儿童摇摇乐
+            chair: true
+            height: 0.813
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:moto:
+    data:
+      item_name: "<!i>Moto"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/moto_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__moto
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.688,0"
+              - type: shulker
+                position: "-1.0,0.0,-0.278"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-1.0,0.0,0.722"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,-0.278"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.722"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 摩托车
+            chair: true
+            height: 0.688
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:bowl:
+    data:
+      item_name: "<!i>Bowl"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/bowl_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__bowl
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.125,0"
+              - type: shulker
+                position: "0.125,0.0,0.181"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 针妙丸的碗
+            chair: true
+            height: 0.125
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:lucky_cat_2m:
+    data:
+      item_name: "<!i>Lucky Cat 2m"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/lucky_cat_2m_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__lucky_cat_2m
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.031,0.0,0.056"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 招财猫
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:yumemi_strawberry_milk:
+    data:
+      item_name: "<!i>Yumemi Strawberry Milk"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/yumemi_strawberry_milk_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__yumemi_strawberry_milk
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 梦美草莓牛奶
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:crystalizedsuns_moms_tombstone:
+    data:
+      item_name: "<!i>Crystalizedsuns Moms Tombstone"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/crystalizedsuns_moms_tombstone_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__crystalizedsuns_moms_tombstone
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.0,0"
+              - type: shulker
+                position: "-0.5,0.0,-0.612"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.5,0.0,0.388"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,-0.612"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.5,0.0,0.388"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "Crystalizedsun 的母亲的墓碑"
+            chair: true
+            height: 0.0
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:legendary_pig_man:
+    data:
+      item_name: "<!i>Legendary Pig Man"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/legendary_pig_man_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__legendary_pig_man
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.188,0"
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "传奇 PigMan 像"
+            chair: true
+            height: 0.188
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:head_of_academycraft:
+    data:
+      item_name: "<!i>Head Of Academycraft"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/head_of_academycraft_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__head_of_academycraft
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.188,0"
+              - type: shulker
+                position: "-0.163,0.0,0.063"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "AcademyCraft 作者像"
+            chair: true
+            height: 0.188
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:fogg05:
+    data:
+      item_name: "<!i>Fogg05"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/fogg05_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__fogg05
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.188,0"
+              - type: shulker
+                position: "0.0,0.0,-0.212"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.0,0.788"
+                scale: 1.0
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: "Fogg05 作者像"
+            chair: true
+            height: 0.188
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:native_drum:
+    data:
+      item_name: "<!i>Native Drum"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/native_drum_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: any
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:chair
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_chair_touhou_little_maid__native_drum
+                position: 0,0,0
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.8
+                height: 1.0
+                blocks_building: false
+                interactive: true
+                invisible: true
+                seats:
+                  - "0,0.875,0"
+              - type: shulker
+                position: "-0.467,0.0,-0.467"
+                scale: 0.934
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.467,0.0,0.467"
+                scale: 0.934
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.467,0.0,-0.467"
+                scale: 0.934
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.467,0.0,0.467"
+                scale: 0.934
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:chair
+        behaviors:
+          - type: touhou_little_maid:seat
+            display_name: 土鼓
+            chair: true
+            height: 0.875
+            y_rot: 0.0
+            seat_out: 0.0
+  touhou_little_maid:altar:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.altar>"
+    model: touhou_little_maid:item/altar
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:altar
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_altar
+                position: 0,0,0
+            hitboxes: []
+  touhou_little_maid:garage_kit:
+    data:
+      item_name: "<!i><lang:block.touhou_little_maid.garage_kit>"
+      components:
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/garage_kit_icon
+    behavior:
+      type: furniture_item
+      rules:
+        ground:
+          rotation: four
+          alignment: center
+      furniture:
+        settings:
+          item: touhou_little_maid:garage_kit
+        variants:
+          ground:
+            elements:
+              - type: better_model
+                model: tlm_block_garage_kit
+                position: 0,0,0
+            hitboxes:
+              - type: shulker
+                position: "0.0,0.0,0.0"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.0,0.5,0.0"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+        loot:
+          template: default:loot_table/furniture
+          arguments:
+            item: touhou_little_maid:garage_kit
+    settings:
+      tags:
+        - touhou_little_maid:furniture
+  touhou_little_maid:maid_grave:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/main
+    behavior:
+      type: furniture_item
+      furniture:
+        settings:
+          item: touhou_little_maid:maid_grave
+        variants:
+          overworld:
+            elements:
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_main_display
+                position:
+                  - 0.03125
+                  - 0.43125
+                  - -0.03125
+                rotation:
+                  - 0.0
+                  - 1.0
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone6_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.19509075
+                  - 0.980785195
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone7_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.19509075
+                  - 0.980785195
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone10_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.137949739
+                  - 0.693518592
+                  - 0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone11_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.137949739
+                  - 0.693518592
+                  - -0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone_display
+                position:
+                  - 0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - -0.065403303
+                  - 0.997858912
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone2_display
+                position:
+                  - 0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - 0.422634238
+                  - 0.906300337
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone3_display
+                position:
+                  - -0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - 0.065403303
+                  - 0.997858912
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_overworld_bone4_display
+                position:
+                  - -0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - -0.422634238
+                  - 0.906300337
+                  - 0.0
+                  - 0.0
+                display_context: none
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.82
+                height: 1.35
+                interactive: true
+          nether:
+            elements:
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_main_display
+                position:
+                  - 0.03125
+                  - 0.43125
+                  - -0.03125
+                rotation:
+                  - 0.0
+                  - 1.0
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone6_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.19509075
+                  - 0.980785195
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone7_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.19509075
+                  - 0.980785195
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone10_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.137949739
+                  - 0.693518592
+                  - 0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone11_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.137949739
+                  - 0.693518592
+                  - -0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone_display
+                position:
+                  - 0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - -0.065403303
+                  - 0.997858912
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone2_display
+                position:
+                  - 0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - 0.422634238
+                  - 0.906300337
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone3_display
+                position:
+                  - -0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - 0.065403303
+                  - 0.997858912
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_nether_bone4_display
+                position:
+                  - -0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - -0.422634238
+                  - 0.906300337
+                  - 0.0
+                  - 0.0
+                display_context: none
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.82
+                height: 1.35
+                interactive: true
+          end:
+            elements:
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_main_display
+                position:
+                  - 0.03125
+                  - 0.43125
+                  - -0.03125
+                rotation:
+                  - 0.0
+                  - 1.0
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone6_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.19509075
+                  - 0.980785195
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone7_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.19509075
+                  - 0.980785195
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone10_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - -0.137949739
+                  - 0.693518592
+                  - 0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone11_display
+                position:
+                  - -0.0
+                  - 0.15
+                  - 0.0
+                rotation:
+                  - 0.137949739
+                  - 0.693518592
+                  - -0.137950245
+                  - -0.693521133
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone_display
+                position:
+                  - 0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - -0.065403303
+                  - 0.997858912
+                  - 0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone2_display
+                position:
+                  - 0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - 0.422634238
+                  - 0.906300337
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone3_display
+                position:
+                  - -0.21875
+                  - 0.853125
+                  - 0.0
+                rotation:
+                  - 0.065403303
+                  - 0.997858912
+                  - -0.0
+                  - 0.0
+                display_context: none
+              - type: item_display
+                item: touhou_little_maid:maid_grave_end_bone4_display
+                position:
+                  - -0.187220659
+                  - 1.188232321
+                  - 0.0
+                rotation:
+                  - -0.422634238
+                  - 0.906300337
+                  - 0.0
+                  - 0.0
+                display_context: none
+            hitboxes:
+              - type: interaction
+                position: 0,0,0
+                width: 0.82
+                height: 1.35
+                interactive: true
+          hidden:
+            elements: []
+            hitboxes: []
+furniture:
+  touhou_little_maid:snack_cabinet:
+    settings:
+      item: touhou_little_maid:snack_cabinet
+    variants:
+      ground:
+        elements:
+          - type: item_display
+            item: touhou_little_maid:snack_cabinet_display
+            translation: "0,0.5,0"
+        hitboxes:
+          - type: shulker
+            position: 0,0,0
+            scale: 1
+            interactive: true
+            invisible: true
+            blocks_building: true
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:snack_cabinet
+  touhou_little_maid:pink_maid_bed:
+    settings:
+      item: touhou_little_maid:pink_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_pink_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-1.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.75"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.75"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:pink_maid_bed
+  touhou_little_maid:white_maid_bed:
+    settings:
+      item: touhou_little_maid:white_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_white_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:white_maid_bed
+  touhou_little_maid:black_maid_bed:
+    settings:
+      item: touhou_little_maid:black_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_black_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:black_maid_bed
+  touhou_little_maid:yellow_maid_bed:
+    settings:
+      item: touhou_little_maid:yellow_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_yellow_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-2.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.258"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.758"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:yellow_maid_bed
+  touhou_little_maid:blue_maid_bed:
+    settings:
+      item: touhou_little_maid:blue_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_blue_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.307,0.0,-1.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.307,0.0,-0.75"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.307,0.0,-0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.307,0.0,0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.193,0.0,-1.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.193,0.0,-0.75"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.193,0.0,-0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.193,0.0,0.25"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:blue_maid_bed
+  touhou_little_maid:green_maid_bed:
+    settings:
+      item: touhou_little_maid:green_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_green_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-2.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-2.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:green_maid_bed
+  touhou_little_maid:purple_maid_bed:
+    settings:
+      item: touhou_little_maid:purple_maid_bed
+    variants:
+      ground:
+        elements:
+          - type: better_model
+            model: tlm_block_purple_maid_bed
+            position: 0,0,0
+        hitboxes:
+          - type: shulker
+            position: "-0.25,0.0,-2.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-1.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "-0.25,0.0,-0.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-2.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-1.273"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+          - type: shulker
+            position: "0.25,0.0,-0.773"
+            scale: 0.5
+            blocks_building: true
+            interactive: true
+            invisible: true
+            can_be_hit_by_projectile: false
+    loot:
+      template: default:loot_table/furniture
+      arguments:
+        item: touhou_little_maid:purple_maid_bed

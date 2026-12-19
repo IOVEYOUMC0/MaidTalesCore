@@ -1,0 +1,773 @@
+[
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:black_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:black_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/black_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:blue_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:blue_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/blue_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "minecraft:book",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:bookshelf"
+    },
+    "id": "touhou_little_maid:altar_recipe/bookshelf"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:hay_block",
+      "minecraft:hay_block",
+      "minecraft:hay_block",
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "minecraft:ender_eye"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:broom"
+    },
+    "id": "touhou_little_maid:altar_recipe/broom"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:quartz_block",
+      "minecraft:quartz_block",
+      "minecraft:quartz_block",
+      "minecraft:quartz_block",
+      "#c:obsidians",
+      "#c:obsidians"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:camera"
+    },
+    "id": "touhou_little_maid:altar_recipe/camera"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#c:dyes/black",
+      "#c:dyes/red",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:cchess"
+    },
+    "id": "touhou_little_maid:altar_recipe/cchess"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "#c:ingots/iron",
+      "#c:ingots/iron",
+      "#c:dyes/yellow",
+      "#c:dyes/red"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:chisel"
+    },
+    "id": "touhou_little_maid:altar_recipe/chisel"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "minecraft:note_block",
+      "minecraft:lever",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:computer"
+    },
+    "id": "touhou_little_maid:altar_recipe/computer"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/lime",
+      "#minecraft:fishes",
+      "#minecraft:fishes",
+      "#minecraft:fishes",
+      "#minecraft:fishes"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:drown_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/drown_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/orange",
+      "#c:obsidians",
+      "#c:obsidians",
+      "#c:obsidians",
+      "#c:obsidians"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:explosion_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/explosion_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:clay_ball",
+      "minecraft:clay_ball",
+      "minecraft:clay_ball",
+      "minecraft:clay_ball",
+      "#c:dyes/orange",
+      "#c:dyes/red"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:extinguisher"
+    },
+    "id": "touhou_little_maid:altar_recipe/extinguisher"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/yellow",
+      "#c:feathers",
+      "#c:feathers",
+      "#c:feathers",
+      "#c:feathers"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:fall_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/fall_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/red",
+      "minecraft:blaze_powder",
+      "minecraft:blaze_powder",
+      "minecraft:blaze_powder",
+      "minecraft:blaze_powder"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:fire_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/fire_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#c:dyes/black",
+      "#c:dyes/white",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:gomoku"
+    },
+    "id": "touhou_little_maid:altar_recipe/gomoku"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:green_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:green_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/green_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.15,
+    "result": {
+      "id": "touhou_little_maid:hakurei_gohei"
+    },
+    "id": "touhou_little_maid:altar_recipe/hakurei_gohei"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:dusts/redstone",
+      "#c:dusts/redstone",
+      "#c:dusts/redstone",
+      "#c:ingots/iron",
+      "#c:ingots/iron",
+      "#c:ingots/iron"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:item_magnet_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/item_magnet_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:obsidians",
+      "#c:obsidians",
+      "#c:obsidians",
+      "#c:dyes/cyan",
+      "#c:dusts/redstone",
+      "#c:dusts/redstone"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:kappa_compass"
+    },
+    "id": "touhou_little_maid:altar_recipe/kappa_compass"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "minecraft:note_block",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:keyboard"
+    },
+    "id": "touhou_little_maid:altar_recipe/keyboard"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/cyan",
+      "minecraft:sugar",
+      "minecraft:sugar",
+      "minecraft:sugar",
+      "minecraft:sugar"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:magic_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/magic_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:gray_wool",
+      "minecraft:gray_wool",
+      "minecraft:gray_wool",
+      "minecraft:gray_wool",
+      "#c:gems/diamond",
+      "minecraft:gray_wool"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.3,
+    "result": {
+      "id": "touhou_little_maid:maid_backpack_big"
+    },
+    "id": "touhou_little_maid:altar_recipe/maid_backpack_big"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:pink_wool",
+      "minecraft:pink_wool",
+      "minecraft:pink_wool",
+      "minecraft:pink_wool",
+      "#c:ingots/gold",
+      "minecraft:pink_wool"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:maid_backpack_middle"
+    },
+    "id": "touhou_little_maid:altar_recipe/maid_backpack_middle"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:red_wool",
+      "minecraft:red_wool",
+      "minecraft:red_wool",
+      "minecraft:red_wool",
+      "#c:ingots/iron",
+      "minecraft:red_wool"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:maid_backpack_small"
+    },
+    "id": "touhou_little_maid:altar_recipe/maid_backpack_small"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#c:dyes/red",
+      "#minecraft:planks",
+      "#c:obsidians",
+      "#c:gems/diamond",
+      "#c:obsidians"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:maid_beacon"
+    },
+    "id": "touhou_little_maid:altar_recipe/maid_beacon"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:wool",
+      "minecraft:clay_ball"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:mute_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/mute_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:ender_pearls",
+      "#minecraft:wool"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:nimble_fabric"
+    },
+    "id": "touhou_little_maid:altar_recipe/nimble_fabric"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:chests/wooden",
+      "minecraft:bamboo",
+      "minecraft:bamboo",
+      "minecraft:bamboo",
+      "minecraft:bamboo",
+      "#minecraft:wool_carpets"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:picnic_basket"
+    },
+    "id": "touhou_little_maid:altar_recipe/picnic_basket"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:pink_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:pink_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/pink_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:crops/nether_wart",
+      "#c:dyes/blue",
+      "minecraft:shield",
+      "minecraft:shield",
+      "minecraft:shield",
+      "minecraft:shield"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:projectile_protect_bauble"
+    },
+    "id": "touhou_little_maid:altar_recipe/projectile_protect_bauble"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:purple_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:purple_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/purple_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper",
+      "#c:dyes/red",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:red_fox_scroll"
+    },
+    "id": "touhou_little_maid:altar_recipe/red_fox_scroll"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "#c:rods/wooden",
+      "minecraft:paper",
+      "minecraft:paper"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.15,
+    "result": {
+      "id": "touhou_little_maid:sanae_gohei"
+    },
+    "id": "touhou_little_maid:altar_recipe/sanae_gohei"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:hay_block",
+      "minecraft:hay_block",
+      "minecraft:granite",
+      "minecraft:granite",
+      "#c:dusts/redstone",
+      "#c:dusts/redstone"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:scarecrow"
+    },
+    "id": "touhou_little_maid:altar_recipe/scarecrow"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:ingots/gold",
+      "#c:ingots/gold",
+      "#c:nuggets/gold",
+      "#c:nuggets/gold",
+      "#c:rods/wooden",
+      "#c:rods/wooden"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:servant_bell"
+    },
+    "id": "touhou_little_maid:altar_recipe/servant_bell"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#c:glass_panes",
+      "#c:glass_panes",
+      "minecraft:barrel"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:snack_cabinet"
+    },
+    "id": "touhou_little_maid:altar_recipe/snack_cabinet"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:ingots/gold",
+      "#c:ingots/gold",
+      "#c:ingots/iron",
+      "#c:ingots/iron",
+      "#c:ingots/iron",
+      "minecraft:note_block"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:trumpet"
+    },
+    "id": "touhou_little_maid:altar_recipe/trumpet"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:gems/emerald",
+      "#c:ender_pearls",
+      "#c:dyes/cyan",
+      "#c:dyes/cyan",
+      "#c:dyes/cyan",
+      "#c:dyes/cyan"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.3,
+    "result": {
+      "id": "touhou_little_maid:ultramarine_orb_elixir"
+    },
+    "id": "touhou_little_maid:altar_recipe/ultramarine_orb_elixir"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#minecraft:planks",
+      "#c:dyes/black",
+      "#c:dyes/white",
+      "#c:gems/emerald"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:wchess"
+    },
+    "id": "touhou_little_maid:altar_recipe/wchess"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper",
+      "minecraft:paper",
+      "#c:dyes/white",
+      "#c:gems/diamond"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.1,
+    "result": {
+      "id": "touhou_little_maid:white_fox_scroll"
+    },
+    "id": "touhou_little_maid:altar_recipe/white_fox_scroll"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:white_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:white_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/white_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "#c:ender_pearls",
+      "#c:chests/wooden",
+      "minecraft:hopper"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:wireless_io"
+    },
+    "id": "touhou_little_maid:altar_recipe/wireless_io"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:item",
+    "ingredients": [
+      "minecraft:yellow_wool",
+      "#minecraft:planks"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.item_craft.result",
+    "power": 0.2,
+    "result": {
+      "id": "touhou_little_maid:yellow_maid_bed"
+    },
+    "id": "touhou_little_maid:altar_recipe/yellow_maid_bed"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "touhou_little_maid:maid",
+    "ingredients": [
+      "touhou_little_maid:film",
+      "#c:gems/lapis",
+      "#c:ingots/gold",
+      "#c:dusts/redstone",
+      "#c:ingots/iron",
+      "minecraft:coal"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.reborn_maid.result",
+    "power": 0.5,
+    "result": {
+      "id": "touhou_little_maid:maid_spawn_egg"
+    },
+    "id": "touhou_little_maid:reborn_maid"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "touhou_little_maid:box",
+    "ingredients": [
+      "#c:gems/diamond",
+      "#c:gems/lapis",
+      "#c:ingots/gold",
+      "#c:dusts/redstone",
+      "#c:ingots/iron",
+      "minecraft:coal"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.spawn_box.result",
+    "power": 0.5,
+    "result": {
+      "id": "touhou_little_maid:maid_spawn_egg"
+    },
+    "id": "touhou_little_maid:spawn_box"
+  },
+  {
+    "type": "touhou_little_maid:altar",
+    "entity": "minecraft:lightning_bolt",
+    "ingredients": [
+      "#c:gunpowders",
+      "#c:gunpowders",
+      "#c:gunpowders",
+      "minecraft:blaze_powder",
+      "minecraft:blaze_powder",
+      "minecraft:blaze_powder"
+    ],
+    "lang": "jei.touhou_little_maid.altar_craft.spawn_lightning_bolt.result",
+    "power": 0.2,
+    "result": {
+      "id": "minecraft:light"
+    },
+    "id": "touhou_little_maid:spawn_lightning_bolt"
+  }
+]

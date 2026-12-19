@@ -1,0 +1,14 @@
+{
+  "maid_pack.authors_and_credits.name": "Authors & Credits",
+  "maid_pack.authors_and_credits.desc": "Original character models for authors & contributors",
+  "maid_pack.geckolib.name": "Geckolib Model",
+  "maid_pack.geckolib.desc": "Models that can use Bedrock Edition animation file",
+  "maid_pack.minecraft_15th.name": "Minecraft Models",
+  "maid_pack.minecraft_15th.desc": "Various Minecraft related models",
+  "pack.touhou_little_maid.maid.name": "Touhou Project Model",
+  "pack.touhou_little_maid.maid.desc": "Default Model",
+  "pack.touhou_little_maid_old.maid.name": "Touhou Project Model",
+  "pack.touhou_little_maid_old.maid.desc": "PC-98 Character",
+  "maid_pack.touhou_little_maid_seihou.name": "Seihou Project Model",
+  "maid_pack.touhou_little_maid_seihou.desc": "Seihou Character"
+}

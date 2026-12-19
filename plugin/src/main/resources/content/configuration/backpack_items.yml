@@ -1,0 +1,84 @@
+items:
+  touhou_little_maid:crafting_table_backpack:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.crafting_table_backpack>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ''
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+        - "<!i><gray><lang:item.touhou_little_maid.crafting_table_backpack.tip></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/crafting_table_backpack_icon
+    settings:
+      tags:
+        - touhou_little_maid:backpack_crafting_table
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+    category:
+      - touhou_little_maid:categories
+
+  touhou_little_maid:ender_chest_backpack:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.ender_chest_backpack>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ''
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+        - "<!i><gray><lang:item.touhou_little_maid.ender_chest_backpack.tip></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/ender_chest_backpack_icon
+    settings:
+      tags:
+        - touhou_little_maid:backpack_ender_chest
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+    category:
+      - touhou_little_maid:categories
+
+  touhou_little_maid:furnace_backpack:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.furnace_backpack>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ''
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+        - "<!i><gray><lang:item.touhou_little_maid.furnace_backpack.tip></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/furnace_backpack_icon
+    settings:
+      tags:
+        - touhou_little_maid:backpack_furnace
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+    category:
+      - touhou_little_maid:categories
+
+  touhou_little_maid:tank_backpack:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.tank_backpack>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ''
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+        - "<!i><gray><lang:item.touhou_little_maid.tank_backpack.tip></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/tank_backpack_icon
+    settings:
+      tags:
+        - touhou_little_maid:backpack_tank
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+    category:
+      - touhou_little_maid:categories

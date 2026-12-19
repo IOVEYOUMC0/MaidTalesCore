@@ -1,0 +1,106 @@
+images:
+  touhou_little_maid:main_menu:
+    file: touhou_little_maid:gui/main_menu.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:working:
+    file: touhou_little_maid:gui/working.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:day:
+    file: touhou_little_maid:gui/day.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:night:
+    file: touhou_little_maid:gui/night.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:all_day:
+    file: touhou_little_maid:gui/all_day.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:sethome:
+    file: touhou_little_maid:gui/sethome.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:pickup:
+    file: touhou_little_maid:gui/pickup.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:riding:
+    file: touhou_little_maid:gui/riding.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:info:
+    file: touhou_little_maid:gui/info.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:bauble:
+    file: touhou_little_maid:gui/bauble.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:bauble_menu:
+    file: touhou_little_maid:gui/bauble_menu.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:skin:
+    file: touhou_little_maid:gui/skin.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:works:
+    file: touhou_little_maid:gui/works.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:lock1:
+    file: touhou_little_maid:gui/lock1.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:lock2:
+    file: touhou_little_maid:gui/lock2.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:lock3:
+    file: touhou_little_maid:gui/lock3.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:none:
+    file: touhou_little_maid:gui/none.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:workbench:
+    file: touhou_little_maid:gui/workbench.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:furnace:
+    file: touhou_little_maid:gui/furnace.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:enderchest:
+    file: touhou_little_maid:gui/enderchest.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom
+  touhou_little_maid:tank:
+    file: touhou_little_maid:gui/tank.png
+    height: 112
+    ascent: -3
+    font: touhou_little_maid:custom

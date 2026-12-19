@@ -1,0 +1,13 @@
+{
+  "en_us.json": "Used to find maids on unloaded chunks",
+  "es_es.json": "Usado para encontrar Maids en chunks descargados",
+  "fr_fr.json": "Utilisez le pour trouver vos Maids se trouvant dans des chunks non chargé",
+  "id_id.json": "Digunakan untuk menemukan Maid pada Chunk yang belum termuat",
+  "ja_jp.json": "読み込まれていないチャンクにいるメイドを表示します",
+  "ko_kr.json": "언로드된 청크에서 메이드를 찾는 데 사용됩니다",
+  "lzh.json": "以以尋未駐區塊之丫鬟",
+  "ru_ru.json": "Используется, чтобы найти горничною в незагруженных чанках",
+  "vi_vn.json": "Dùng để tìm maid ở các chunk không được tải",
+  "zh_cn.json": "用来在未加载区块上寻找女仆",
+  "zh_tw.json": "用來在未載入區塊上尋找女僕"
+}

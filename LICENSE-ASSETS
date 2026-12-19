@@ -1,0 +1,73 @@
+MaidTalesCore Asset License
+===========================
+
+This file covers the assets in this repository that are converted from the
+upstream Minecraft mod "Touhou Little Maid". It does not cover source code and
+it does not cover the hand-drawn GUI images listed in LICENSE-GUI-IMAGES.
+
+1. Covered assets
+
+The following assets, when converted from the upstream mod, are licensed under
+the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License (CC BY-NC-SA 4.0):
+
+  - BetterModel model files and their textures
+  - Gecko animations and animation metadata
+  - Sound effects and sound subtitles
+  - Language text and item or block display text
+  - Resource pack model, texture, and font data
+  - CraftEngine content package data such as item, block, furniture, and recipe
+    definitions
+  - Runtime manifests, altar structure data, and other generated content
+
+Hand-drawn GUI images under the textures/gui directory are excluded from this
+license. They are covered by LICENSE-GUI-IMAGES instead.
+
+2. Your rights and obligations
+
+You may share (copy and redistribute) and adapt (remix, transform, and build
+upon) the covered assets only under the following conditions:
+
+  Attribution (BY): You must give appropriate credit to the original authors.
+  The upstream mod credits include tartaric_acid (programming), Succinum,
+  Pajinyi, ZeniCrow, Tian_mi, Paulzzh, and YurisCat (art), and the sound credits
+  include Amitano Koe Zaiyou Koubou and the BOOTH voice pack. You must provide a
+  link to CC BY-NC-SA 4.0 and indicate whether changes were made. You may give
+  credit in any reasonable manner, but not in any way that suggests the
+  licensor endorses you or your use.
+
+  NonCommercial (NC): You may not use the covered assets for commercial
+  purposes. You may not distribute them as part of any paid or monetized
+  product or service.
+
+  ShareAlike (SA): If you remix, transform, or build upon the covered assets,
+  you must distribute your contributions under the same license as the
+  original, or under a license that is compatible with CC BY-NC-SA 4.0.
+
+  No additional restrictions: You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+3. No warranty
+
+The covered assets are provided "as is", without warranty of any kind, express
+or implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and noninfringement.
+
+4. License text
+
+The full license text is available at:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+A human-readable summary is available at:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Copyright (c) 2019-2026 tartaric_acid and the upstream mod contributors, for the
+converted asset portion covered by this file.
+
+5. Source code
+
+Source code in this repository (directories api, plugin, converter, and molang)
+is licensed under GPL-2.0. See the LICENSE file. Code and assets are licensed
+per component. The two licenses must not be merged or replaced by a single
+license for the whole repository.

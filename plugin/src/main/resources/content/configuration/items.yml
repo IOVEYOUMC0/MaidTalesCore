@@ -1,0 +1,1040 @@
+items:
+  touhou_little_maid:maid_spawn_egg:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.maid_spawn_egg>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/maid_spawn_egg
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:fairy_spawn_egg:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.fairy_spawn_egg>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/fairy_spawn_egg
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:hakurei_gohei:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.hakurei_gohei>"
+      components:
+        minecraft:max_damage: 1200
+        minecraft:enchantable:
+          value: 1
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      attribute_modifiers:
+        -
+          type: minecraft:attack_damage
+          id: minecraft:base_attack_damage
+          slot: mainhand
+          amount: 4.0
+          operation: add_value
+        -
+          type: minecraft:attack_speed
+          id: minecraft:base_attack_speed
+          slot: mainhand
+          amount: -2.0
+          operation: add_value
+      hide_tooltip:
+        - attribute_modifiers
+      lore:
+        - ""
+        - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+        - "<!i><dark_green>  5.0 <lang:attribute.name.attack_damage></dark_green>"
+        - "<!i><dark_green>  2.0 <lang:attribute.name.attack_speed></dark_green>"
+    updater:
+      "1":
+        type: apply_data
+        data:
+          attribute_modifiers:
+            -
+              type: minecraft:attack_damage
+              id: minecraft:base_attack_damage
+              slot: mainhand
+              amount: 4.0
+              operation: add_value
+            -
+              type: minecraft:attack_speed
+              id: minecraft:base_attack_speed
+              slot: mainhand
+              amount: -2.0
+              operation: add_value
+      "2":
+        type: apply_data
+        data:
+          hide_tooltip:
+            - attribute_modifiers
+          insert_lore:
+            position: TAIL
+            lore:
+              - ""
+              - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+              - "<!i><dark_green>  5.0 <lang:attribute.name.attack_damage></dark_green>"
+              - "<!i><dark_green>  2.0 <lang:attribute.name.attack_speed></dark_green>"
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/hakurei_gohei
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/hakurei_gohei_in_hand
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:sanae_gohei:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.sanae_gohei>"
+      components:
+        minecraft:max_damage: 1200
+        minecraft:enchantable:
+          value: 1
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      attribute_modifiers:
+        -
+          type: minecraft:attack_damage
+          id: minecraft:base_attack_damage
+          slot: mainhand
+          amount: 4.0
+          operation: add_value
+        -
+          type: minecraft:attack_speed
+          id: minecraft:base_attack_speed
+          slot: mainhand
+          amount: -2.0
+          operation: add_value
+      hide_tooltip:
+        - attribute_modifiers
+      lore:
+        - ""
+        - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+        - "<!i><dark_green>  5.0 <lang:attribute.name.attack_damage></dark_green>"
+        - "<!i><dark_green>  2.0 <lang:attribute.name.attack_speed></dark_green>"
+    updater:
+      "1":
+        type: apply_data
+        data:
+          attribute_modifiers:
+            -
+              type: minecraft:attack_damage
+              id: minecraft:base_attack_damage
+              slot: mainhand
+              amount: 4.0
+              operation: add_value
+            -
+              type: minecraft:attack_speed
+              id: minecraft:base_attack_speed
+              slot: mainhand
+              amount: -2.0
+              operation: add_value
+      "2":
+        type: apply_data
+        data:
+          hide_tooltip:
+            - attribute_modifiers
+          insert_lore:
+            position: TAIL
+            lore:
+              - ""
+              - "<!i><gray><lang:item.modifiers.mainhand></gray>"
+              - "<!i><dark_green>  5.0 <lang:attribute.name.attack_damage></dark_green>"
+              - "<!i><dark_green>  2.0 <lang:attribute.name.attack_speed></dark_green>"
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/sanae_gohei
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/sanae_gohei_in_hand
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_0:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_0
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_1:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_1
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_2:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_2
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_3:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_3
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_4:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_4
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_5:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_5
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_6:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_6
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_7:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_7
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_8:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_8
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_9:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_9
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:power_point_orb_10:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.power_point>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/power_point_orb_10
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:smart_slab_empty:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.smart_slab>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: rare
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.smart_slab.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/smart_slab_empty
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:smart_slab_init:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.smart_slab>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: rare
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.smart_slab.maid_name.unknown_line></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.smart_slab.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/smart_slab_init
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:maid_backpack_small:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.maid_backpack_small>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/maid_backpack_small
+    settings:
+      tags:
+        - touhou_little_maid:backpack_small
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+  touhou_little_maid:maid_backpack_middle:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.maid_backpack_middle>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/maid_backpack_middle
+    settings:
+      tags:
+        - touhou_little_maid:backpack_middle
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+  touhou_little_maid:maid_backpack_big:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.maid_backpack_big>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><gold><lang:tooltips.touhou_little_maid.backpack.desc></gold>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.backpack.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/maid_backpack_big
+    settings:
+      tags:
+        - touhou_little_maid:backpack_big
+        - touhou_little_maid:backpack
+        - touhou_little_maid:maid
+  touhou_little_maid:substitute_jizo:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.substitute_jizo>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: epic
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.substitute_jizo.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/substitute_jizo
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:ultramarine_orb_elixir:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.ultramarine_orb_elixir></gold>"
+      components:
+        minecraft:max_damage: 6
+        minecraft:enchantable:
+          value: 1
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/ultramarine_orb_elixir
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:explosion_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.explosion_protect_bauble></gold>"
+      components:
+        minecraft:max_damage: 32
+        minecraft:enchantable:
+          value: 1
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/explosion_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:fire_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.fire_protect_bauble></gold>"
+      components:
+        minecraft:enchantable:
+          value: 1
+        minecraft:max_damage: 128
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/fire_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:projectile_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.projectile_protect_bauble></gold>"
+      components:
+        minecraft:enchantable:
+          value: 1
+        minecraft:max_damage: 64
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/projectile_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:magic_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.magic_protect_bauble></gold>"
+      components:
+        minecraft:enchantable:
+          value: 1
+        minecraft:max_damage: 128
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/magic_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:fall_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.fall_protect_bauble></gold>"
+      components:
+        minecraft:max_damage: 32
+        minecraft:enchantable:
+          value: 1
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/fall_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:drown_protect_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.drown_protect_bauble></gold>"
+      components:
+        minecraft:enchantable:
+          value: 1
+        minecraft:max_damage: 64
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/drown_protect_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:nimble_fabric:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.nimble_fabric></gold>"
+      components:
+        minecraft:enchantable:
+          value: 1
+        minecraft:max_damage: 64
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/nimble_fabric
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:item_magnet_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.item_magnet_bauble></gold>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/item_magnet_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:mute_bauble:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.mute_bauble></gold>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/mute_bauble
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:wireless_io:
+    data:
+      item_name: "<!i><gold><lang:item.touhou_little_maid.wireless_io></gold>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><green>▍ </green><gray><lang:tooltips.touhou_little_maid.wireless_io.io_mode.output></gray>"
+        - "<!i><green>▍ </green><gray><lang:tooltips.touhou_little_maid.wireless_io.filter_mode.whitelist></gray>"
+        - "<!i><green>▍ </green><gray><lang:tooltips.touhou_little_maid.wireless_io.binding_pos.none></gray>"
+        - ""
+        - "<!i><gray><lang:tooltips.touhou_little_maid.wireless_io.usage.1></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.wireless_io.usage.2></gray>"
+        - ""
+        - "<!i><green><lang:tooltips.touhou_little_maid.bauble.desc></green>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.bauble.usage></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/wireless_io
+    settings:
+      tags:
+        - touhou_little_maid:bauble
+  touhou_little_maid:trumpet:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.trumpet>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.trumpet.desc.usage></gray>"
+        - "<!i><dark_red><lang:tooltips.touhou_little_maid.trumpet.desc.note></dark_red>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/trumpet
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:red_fox_scroll:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.red_fox_scroll>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.fox_scroll.red></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/red_fox_scroll
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:white_fox_scroll:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.white_fox_scroll>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.fox_scroll.white></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/white_fox_scroll
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:servant_bell:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.servant_bell>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.servant_bell.desc.1></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.servant_bell.desc.2></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/servant_bell
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:kappa_compass:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.kappa_compass>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gold><lang:message.touhou_little_maid.kappa_compass.usage.set_pos></gold>"
+        - "<!i><gold><lang:message.touhou_little_maid.kappa_compass.usage.clear_pos></gold>"
+        - "<!i><light_purple><lang:message.touhou_little_maid.kappa_compass.usage.write_pos_to_maid></light_purple>"
+        - "<!i><light_purple><lang:message.touhou_little_maid.kappa_compass.usage.clear_maid_pos></light_purple>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kappa_compass
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:extinguisher:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.extinguisher>"
+      components:
+        minecraft:max_damage: 128
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/extinguisher
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/extinguisher_in_hand
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:favorability_tool_add:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.favorability_tool_add>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: epic
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.favorability_tool.add></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/favorability_tool_add
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:favorability_tool_reduce:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.favorability_tool_reduce>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: epic
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.favorability_tool.reduce></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/favorability_tool_reduce
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:favorability_tool_full:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.favorability_tool_full>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: epic
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.favorability_tool.full></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/favorability_tool_full
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:camera:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.camera>"
+      components:
+        minecraft:max_damage: 50
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><dark_green><lang:tooltips.touhou_little_maid.camera.desc></dark_green>"
+    model:
+      type: minecraft:select
+      property: minecraft:display_context
+      cases:
+        -
+          when:
+            - gui
+          model:
+            type: minecraft:model
+            path: touhou_little_maid:item/camera
+      fallback:
+        type: minecraft:model
+        path: touhou_little_maid:item/camera_in_hand
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:photo:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.photo>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><dark_red><lang:tooltips.touhou_little_maid.photo.no_data.desc></dark_red>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/photo
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:film:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.film>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><dark_red><lang:tooltips.touhou_little_maid.film.no_data.desc></dark_red>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/film
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:chisel:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.chisel>"
+      components:
+        minecraft:max_damage: 64
+        minecraft:damage: 0
+        minecraft:max_stack_size: 1
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/chisel
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:chair_show:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.chair_show>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair_show.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/chair_show
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:broom:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.broom>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.broom.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/broom
+    settings:
+      tags:
+        - touhou_little_maid:misc
+  touhou_little_maid:entity_id_copy:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.entity_id_copy>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.entity_id_copy.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/entity_id_copy
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:owner_conversion_tool:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.owner_conversion_tool>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: epic
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/owner_conversion_tool
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:change_chair_model:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/change_chair_model
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:change_maid_model:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/change_maid_model
+    settings:
+      tags:
+        - touhou_little_maid:model
+  touhou_little_maid:maid_100_healthy:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/maid_100_healthy
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:kill_100:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kill_100
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:kill_slime_300:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kill_slime_300
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:all_netherite_equipment:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/all_netherite_equipment
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:kill_wither:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kill_wither
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:kill_dragon:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/kill_dragon
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:tacz_gun_icon:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.advancement_icon>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.advancement_icon.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/tacz_gun_icon
+    settings:
+      tags:
+        - touhou_little_maid:admin
+  touhou_little_maid:chair:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.chair>"
+      components:
+        minecraft:max_stack_size: 1
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.place.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.destroy.desc></gray>"
+        - "<!i><gray><lang:tooltips.touhou_little_maid.chair.gui.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/chair_icon
+  touhou_little_maid:entity_placeholder:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.entity_placeholder>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/entity_placeholder
+  touhou_little_maid:memorizable_gensokyo:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.memorizable_gensokyo>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/memorizable_gensokyo
+  touhou_little_maid:reborn_maid:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.reborn_maid>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/reborn_maid
+  touhou_little_maid:smart_slab_has_maid:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.smart_slab>"
+      components:
+        minecraft:max_stack_size: 1
+        minecraft:rarity: rare
+      lore:
+        - "<!i><gray><lang:tooltips.touhou_little_maid.smart_slab.desc></gray>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/smart_slab_has_maid
+    settings:
+      tags:
+        - touhou_little_maid:maid
+  touhou_little_maid:spawn_box:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.spawn_box>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/spawn_box
+  touhou_little_maid:spawn_lightning_bolt:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.spawn_lightning_bolt>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/spawn_lightning_bolt
+  touhou_little_maid:model_pack_icon_touhou_little_maid:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_touhou_little_maid>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_touhou_little_maid
+  touhou_little_maid:model_pack_icon_authors_and_credits:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_authors_and_credits>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_authors_and_credits
+  touhou_little_maid:model_pack_icon_geckolib:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_geckolib>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_geckolib
+  touhou_little_maid:model_pack_icon_minecraft_15th:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_minecraft_15th>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_minecraft_15th
+  touhou_little_maid:model_pack_icon_touhou_little_maid_old:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_touhou_little_maid_old>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_touhou_little_maid_old
+  touhou_little_maid:model_pack_icon_touhou_little_maid_seihou:
+    data:
+      item_name: "<!i><lang:item.touhou_little_maid.model_pack_icon_touhou_little_maid_seihou>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/model_pack_icon_touhou_little_maid_seihou

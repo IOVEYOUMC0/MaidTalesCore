@@ -1,0 +1,10 @@
+build/
+.gradle/
+.idea/
+*.iml
+/dist/
+__pycache__/
+*.pyc
+
+# 原模组音频由 Gradle 从 tlmSource 读取。
+/plugin/src/main/resources/content/resourcepack/assets/touhou_little_maid/sounds/maid_peco/

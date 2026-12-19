@@ -1,0 +1,5 @@
+items:
+  touhou_little_maid:fishing_float:
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:item/fishing_float

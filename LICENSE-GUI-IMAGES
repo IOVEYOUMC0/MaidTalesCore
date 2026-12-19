@@ -1,0 +1,68 @@
+MaidTalesCore GUI Image License
+===============================
+
+The GUI images listed in this file were drawn by HuiDu_OwO and are not derived
+from the upstream mod. They are not covered by LICENSE-ASSETS and are not
+licensed under CC BY-NC-SA 4.0.
+
+1. Rights notice
+
+Copyright (c) 2026 HuiDu_OwO. All rights reserved.
+
+These images are provided under the All Rights Reserved terms below.
+
+2. Permitted use
+
+You may use these images only as part of an unmodified official release of
+MaidTalesCore obtained from its official distribution channel. You may
+redistribute that unmodified release together with the images it contains.
+
+This limited permission does not allow you to:
+
+  - extract these images from the release or the repository
+  - copy or reuse these images in another project, product, resource pack, or
+    server
+  - modify, recolor, crop, or create derivative works from these images
+  - redistribute these images separately from an unmodified official release
+  - sublicense these images or transfer any of the rights above
+
+Any use not expressly permitted in this section requires prior written
+permission from the copyright holder.
+
+3. No warranty
+
+These images are provided "as is", without warranty of any kind, express or
+implied. The copyright holder is not liable for any claim, damage, or other
+liability arising from the use of these images.
+
+4. Covered files
+
+The following files under
+plugin/src/main/resources/content/resourcepack/assets/touhou_little_maid/
+textures/gui/ are covered by this license:
+
+  all_day.png
+  bauble_menu.png
+  bauble.png
+  day.png
+  enderchest.png
+  furnace.png
+  info.png
+  lock1.png
+  lock2.png
+  lock3.png
+  main_menu.png
+  night.png
+  none.png
+  pickup.png
+  riding.png
+  sethome.png
+  skin.png
+  tank.png
+  workbench.png
+  working.png
+  works.png
+
+All other assets in this repository are covered by LICENSE-ASSETS. All source
+code in this repository is covered by the LICENSE file. The three components
+are licensed separately.

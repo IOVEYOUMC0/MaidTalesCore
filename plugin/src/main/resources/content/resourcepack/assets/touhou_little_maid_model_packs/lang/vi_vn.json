@@ -1,0 +1,14 @@
+{
+  "maid_pack.authors_and_credits.name": "Tác Giả丨Người Đóng Góp",
+  "maid_pack.authors_and_credits.desc": "Model nhân vật gốc của các tác giả và người đóng góp",
+  "maid_pack.geckolib.name": "Model Geckolib",
+  "maid_pack.geckolib.desc": "Model sử dụng hoạt ảnh Bedrock Edition",
+  "maid_pack.minecraft_15th.name": "Gói Model Minecraft",
+  "maid_pack.minecraft_15th.desc": "Các model liên quan đến Minecraft",
+  "pack.touhou_little_maid.maid.name": "Model Touhou Project",
+  "pack.touhou_little_maid.maid.desc": "Model Mặc Định",
+  "pack.touhou_little_maid_old.maid.name": "Model Touhou Project",
+  "pack.touhou_little_maid_old.maid.desc": "Nhân vật PC-98",
+  "maid_pack.touhou_little_maid_seihou.name": "Model Seihou Project",
+  "maid_pack.touhou_little_maid_seihou.desc": "Nhân Vật Seihou Project"
+}

@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "0": "touhou_little_maid:bedrock/entity/tombstone/tombstone_the_nether",
+    "particle": "touhou_little_maid:bedrock/entity/tombstone/tombstone_the_nether"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5642,
+        2.9083,
+        5.5
+      ],
+      "to": [
+        8.5642,
+        12.9083,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.25,
+            10.75,
+            1.75,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            10.75,
+            1.25,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3.0,
+            10.75,
+            3.5,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1.75,
+            10.75,
+            3.0,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1.75,
+            10.75,
+            1.25,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2.25,
+            9.5,
+            1.75,
+            10.75
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

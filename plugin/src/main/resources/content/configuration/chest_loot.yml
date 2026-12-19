@@ -1,0 +1,311 @@
+loots:
+  touhou_little_maid:chest/power_point:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:power_point
+            weight: 1
+            functions:
+              - type: set_count
+                count:
+                  type: uniform
+                  min: 1
+                  max: 2
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: chest_power_point
+          - type: empty
+            weight: 2
+  touhou_little_maid:chest/normal_backpack:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:maid_backpack_small
+            weight: 3
+          - type: item
+            item: touhou_little_maid:maid_backpack_middle
+            weight: 9
+          - type: item
+            item: touhou_little_maid:maid_backpack_big
+            weight: 4
+          - type: empty
+            weight: 50
+  touhou_little_maid:chest/normal_bauble:
+    pools:
+      - rolls:
+          type: uniform
+          min: 1
+          max: 3
+        entries:
+          - type: item
+            item: touhou_little_maid:explosion_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:fire_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:projectile_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:magic_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:fall_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:drown_protect_bauble
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:explosion_protect_bauble
+            weight: 4
+          - type: item
+            item: touhou_little_maid:fire_protect_bauble
+            weight: 4
+          - type: item
+            item: touhou_little_maid:projectile_protect_bauble
+            weight: 4
+          - type: item
+            item: touhou_little_maid:magic_protect_bauble
+            weight: 4
+          - type: item
+            item: touhou_little_maid:fall_protect_bauble
+            weight: 4
+          - type: item
+            item: touhou_little_maid:drown_protect_bauble
+            weight: 4
+          - type: empty
+            weight: 90
+  touhou_little_maid:chest/rare_bauble:
+    pools:
+      - rolls:
+          type: uniform
+          min: 1
+          max: 2
+        entries:
+          - type: item
+            item: touhou_little_maid:nimble_fabric
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:nimble_fabric
+            weight: 1
+          - type: item
+            item: touhou_little_maid:item_magnet_bauble
+            weight: 1
+          - type: empty
+            weight: 6
+  touhou_little_maid:chest/very_rare_bauble:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:ultramarine_orb_elixir
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+          - type: item
+            item: touhou_little_maid:ultramarine_orb_elixir
+            weight: 2
+          - type: empty
+            weight: 4
+  touhou_little_maid:chest/shrine_less:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:shrine
+            weight: 1
+          - type: empty
+            weight: 9
+  touhou_little_maid:chest/shrine_more:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:shrine
+            weight: 1
+          - type: empty
+            weight: 2
+  touhou_little_maid:chest/maid_buried_treasure:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:smart_slab_empty
+            weight: 1
+          - type: empty
+            weight: 4
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:shrine
+            weight: 1
+          - type: empty
+            weight: 1
+  touhou_little_maid:chest/spawn_bonus:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:maid_backpack_small
+            weight: 3
+          - type: item
+            item: touhou_little_maid:maid_backpack_middle
+            weight: 9
+          - type: item
+            item: touhou_little_maid:maid_backpack_big
+            weight: 4
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:power_point
+            weight: 1
+            functions:
+              - type: set_count
+                count:
+                  type: uniform
+                  min: 3
+                  max: 9
+  touhou_little_maid:chest/structure_spawn_maid_gift:
+    pools:
+      - rolls:
+          type: uniform
+          min: 1
+          max: 2
+        entries:
+          - type: item
+            item: minecraft:cake
+            weight: 1
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:camera
+            weight: 1
+            functions:
+              - type: apply_data
+                data:
+                  pdc:
+                    xiaomengmaid:chest_loot_modifier: camera_damage
+  touhou_little_maid:fishing/power_point:
+    pools:
+      - rolls: 1
+        entries:
+          - type: item
+            item: touhou_little_maid:power_point
+            weight: 1
+          - type: empty
+            weight: 9
+loot_sources:
+  touhou_little_maid:chest_power_point:
+    type: container
+    overwrite: none
+    loot: touhou_little_maid:chest/power_point
+  touhou_little_maid:abandoned_mineshaft:
+    type: container
+    target: minecraft:chests/abandoned_mineshaft
+    overwrite: none
+    loot: touhou_little_maid:chest/normal_backpack
+  touhou_little_maid:ancient_city:
+    type: container
+    target: minecraft:chests/ancient_city
+    overwrite: none
+    loot: touhou_little_maid:chest/shrine_less
+  touhou_little_maid:bastion_treasure:
+    type: container
+    target: minecraft:chests/bastion_treasure
+    overwrite: none
+    loot: touhou_little_maid:chest/shrine_less
+  touhou_little_maid:desert_pyramid:
+    type: container
+    target: minecraft:chests/desert_pyramid
+    overwrite: none
+    loot: touhou_little_maid:chest/rare_bauble
+  touhou_little_maid:end_city_treasure:
+    type: container
+    target: minecraft:chests/end_city_treasure
+    overwrite: none
+    loot: touhou_little_maid:chest/shrine_more
+  touhou_little_maid:jungle_temple:
+    type: container
+    target: minecraft:chests/jungle_temple
+    overwrite: none
+    loot: touhou_little_maid:chest/rare_bauble
+  touhou_little_maid:maid_buried_treasure:
+    type: container
+    target: minecraft:chests/buried_treasure
+    overwrite: none
+    loot: touhou_little_maid:chest/maid_buried_treasure
+  touhou_little_maid:pillager_outpost_gift:
+    type: container
+    target: minecraft:chests/pillager_outpost
+    overwrite: none
+    loot: touhou_little_maid:chest/structure_spawn_maid_gift
+  touhou_little_maid:spawn_bonus_chest:
+    type: container
+    target: minecraft:chests/spawn_bonus_chest
+    overwrite: none
+    loot: touhou_little_maid:chest/spawn_bonus
+  touhou_little_maid:stronghold_library:
+    type: container
+    target: minecraft:chests/stronghold_library
+    overwrite: none
+    loot: touhou_little_maid:chest/shrine_less
+  touhou_little_maid:village_temple:
+    type: container
+    target: minecraft:chests/village/village_temple
+    overwrite: none
+    loot: touhou_little_maid:chest/normal_bauble
+  touhou_little_maid:woodland_mansion_bauble:
+    type: container
+    target: minecraft:chests/woodland_mansion
+    overwrite: none
+    loot: touhou_little_maid:chest/very_rare_bauble
+  touhou_little_maid:woodland_mansion_gift:
+    type: container
+    target: minecraft:chests/woodland_mansion
+    overwrite: none
+    loot: touhou_little_maid:chest/structure_spawn_maid_gift
+  touhou_little_maid:fishing_power_point:
+    type: fishing
+    overwrite: none
+    loot: touhou_little_maid:fishing/power_point

@@ -1,0 +1,320 @@
+{
+  "default": "touhou_little_maid:cushion",
+  "chairs": [
+    {
+      "id": "touhou_little_maid:geckolib_qingluka",
+      "name": "艾利克斯",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_stage",
+      "name": "舞台",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_japanese_lottery_machine",
+      "name": "日式摇奖机",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_fishpond",
+      "name": "钓鱼池",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_mine",
+      "name": "矿井",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_logging_hut",
+      "name": "木工小屋",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_kitchen",
+      "name": "厨房",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_dining_table_default",
+      "name": "餐桌",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_dining_table_spring",
+      "name": "餐桌",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_dining_table_summer",
+      "name": "餐桌",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_dining_table_autumn",
+      "name": "餐桌",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_dining_table_winter",
+      "name": "餐桌",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_cumin_lamb_chop",
+      "name": "孜然羊排",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_hot_spring",
+      "name": "温泉",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_picnic_cloth",
+      "name": "野餐布",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_elite_slime",
+      "name": "精灵史莱姆",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_slime",
+      "name": "史莱姆",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_flip_phone",
+      "name": "翻盖手机",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_fox_demon_statue",
+      "name": "狐妖雕像",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_fox_demon_statue_1",
+      "name": "狐妖雕像",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_bathroom",
+      "name": "厕所",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_backpack",
+      "name": "背篓",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_cabinet",
+      "name": "手办柜",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_single_bed",
+      "name": "单人床",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_double_bed",
+      "name": "双人床",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_shrine",
+      "name": "神社",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_3d_printer",
+      "name": "3D 打印机",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_doorbell_ground",
+      "name": "门铃（地面）",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_doorbell_wall",
+      "name": "门铃（墙壁）",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:next_update_model_exchange_machine",
+      "name": "兑换机",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:cushion",
+      "name": "坐垫",
+      "height": 0.188
+    },
+    {
+      "id": "touhou_little_maid:class_desk",
+      "name": "课桌",
+      "height": 0.938
+    },
+    {
+      "id": "touhou_little_maid:class_chair",
+      "name": "课椅",
+      "height": 0.375
+    },
+    {
+      "id": "touhou_little_maid:kotatsu",
+      "name": "被炉",
+      "height": 0.813
+    },
+    {
+      "id": "touhou_little_maid:play_station",
+      "name": "游戏机",
+      "height": 0.063
+    },
+    {
+      "id": "touhou_little_maid:tall_stool",
+      "name": "高脚凳",
+      "height": 0.938
+    },
+    {
+      "id": "touhou_little_maid:low_stool",
+      "name": "低脚凳",
+      "height": 0.5
+    },
+    {
+      "id": "touhou_little_maid:barbecue_booth",
+      "name": "烧烤摊",
+      "height": 1.0
+    },
+    {
+      "id": "touhou_little_maid:barbecue_booth_2",
+      "name": "烧烤摊",
+      "height": 0.125
+    },
+    {
+      "id": "touhou_little_maid:long_stool",
+      "name": "长条凳",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:square_table",
+      "name": "八仙桌",
+      "height": 0.938
+    },
+    {
+      "id": "touhou_little_maid:mahjong_table",
+      "name": "麻将桌",
+      "height": 0.938
+    },
+    {
+      "id": "touhou_little_maid:beach_chair",
+      "name": "沙滩椅",
+      "height": 0.313
+    },
+    {
+      "id": "touhou_little_maid:parasol",
+      "name": "遮阳伞",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:water_wheel",
+      "name": "水车",
+      "height": 0.188
+    },
+    {
+      "id": "touhou_little_maid:saisen_bako",
+      "name": "赛钱箱",
+      "height": 1.063
+    },
+    {
+      "id": "touhou_little_maid:well",
+      "name": "惊鹿",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:torii",
+      "name": "鸟居",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:torii_2",
+      "name": "鸟居",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:torii_3",
+      "name": "鸟居",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:ema",
+      "name": "绘马墙",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:anti_collision_bucket",
+      "name": "防撞桶",
+      "height": 0.875
+    },
+    {
+      "id": "touhou_little_maid:park_bench",
+      "name": "公园长椅",
+      "height": 0.438
+    },
+    {
+      "id": "touhou_little_maid:rinnosuke_children_toys",
+      "name": "霖之助牌儿童摇摇乐",
+      "height": 0.813
+    },
+    {
+      "id": "touhou_little_maid:moto",
+      "name": "摩托车",
+      "height": 0.688
+    },
+    {
+      "id": "touhou_little_maid:bowl",
+      "name": "针妙丸的碗",
+      "height": 0.125
+    },
+    {
+      "id": "touhou_little_maid:lucky_cat_2m",
+      "name": "招财猫",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:yumemi_strawberry_milk",
+      "name": "梦美草莓牛奶",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:crystalizedsuns_moms_tombstone",
+      "name": "Crystalizedsun 的母亲的墓碑",
+      "height": 0.0
+    },
+    {
+      "id": "touhou_little_maid:legendary_pig_man",
+      "name": "传奇 PigMan 像",
+      "height": 0.188
+    },
+    {
+      "id": "touhou_little_maid:head_of_academycraft",
+      "name": "AcademyCraft 作者像",
+      "height": 0.188
+    },
+    {
+      "id": "touhou_little_maid:fogg05",
+      "name": "Fogg05 作者像",
+      "height": 0.188
+    },
+    {
+      "id": "touhou_little_maid:native_drum",
+      "name": "土鼓",
+      "height": 0.875
+    }
+  ]
+}

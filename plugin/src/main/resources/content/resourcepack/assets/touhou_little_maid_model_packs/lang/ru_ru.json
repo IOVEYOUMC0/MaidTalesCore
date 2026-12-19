@@ -1,0 +1,14 @@
+{
+  "maid_pack.authors_and_credits.name": "Авторы и титры",
+  "maid_pack.authors_and_credits.desc": "Оригинальные модели для авторов и участников",
+  "maid_pack.geckolib.name": "Модель Geckolib",
+  "maid_pack.geckolib.desc": "Модели, которые могут использовать анимационный файл Bedrock Edition",
+  "maid_pack.minecraft_15th.name": "Модели Minecraft",
+  "maid_pack.minecraft_15th.desc": "Различные модели Minecraft",
+  "pack.touhou_little_maid.maid.name": "Модель Touhou Project",
+  "pack.touhou_little_maid.maid.desc": "Модель по умолчанию",
+  "pack.touhou_little_maid_old.maid.name": "Модель Touhou Project",
+  "pack.touhou_little_maid_old.maid.desc": "Персонаж PC-98",
+  "maid_pack.touhou_little_maid_seihou.name": "Модель Seihou Project",
+  "maid_pack.touhou_little_maid_seihou.desc": "Персонажи из Seihou "
+}

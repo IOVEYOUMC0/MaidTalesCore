@@ -1,0 +1,5 @@
+# Stops BetterModel from packaging these maid namespaces at the next server restart.
+# Example: [touhou_little_maid_old, geckolib, my_custom_pack]
+disabled-packs: []
+# Voice packs excluded at next startup: default, littlemaid_peco, or IDs from sound-packs/.
+disabled-sound-packs: []

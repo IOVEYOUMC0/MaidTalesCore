@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "0": "touhou_little_maid:bedrock/entity/tombstone/tombstone_the_end",
+    "particle": "touhou_little_maid:bedrock/entity/tombstone/tombstone_the_end"
+  },
+  "elements": [
+    {
+      "from": [
+        6.872,
+        5.5934,
+        5.5
+      ],
+      "to": [
+        8.872,
+        9.5934,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.0,
+            10.75,
+            5.5,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3.75,
+            10.75,
+            5.0,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            6.75,
+            10.75,
+            7.25,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            10.75,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            10.75,
+            5.0,
+            9.5
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            9.5,
+            5.5,
+            10.75
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

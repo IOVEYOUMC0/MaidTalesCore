@@ -1,0 +1,29 @@
+            hitboxes:
+              - type: shulker
+                position: "-0.25,0.0,-0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "-0.25,0.0,0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.25,0.0,-0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false
+              - type: shulker
+                position: "0.25,0.0,0.25"
+                scale: 0.5
+                blocks_building: true
+                interactive: true
+                invisible: true
+                can_be_hit_by_projectile: false

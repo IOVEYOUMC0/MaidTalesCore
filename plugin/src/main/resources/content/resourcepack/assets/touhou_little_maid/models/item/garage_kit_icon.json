@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "touhou_little_maid:item/garage_kit/tlm_maid_touhou_little_maid__hakurei_reimu"
+  }
+}

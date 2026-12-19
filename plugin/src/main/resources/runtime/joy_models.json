@@ -1,0 +1,46 @@
+{
+  "joys": [
+    {
+      "id": "touhou_little_maid:gomoku",
+      "joy_type": "Gomoku",
+      "height": 0.0,
+      "y_rot": 0.0,
+      "seat_out": 2.2
+    },
+    {
+      "id": "touhou_little_maid:cchess",
+      "joy_type": "Gomoku",
+      "height": 0.0,
+      "y_rot": 0.0,
+      "seat_out": 2.2
+    },
+    {
+      "id": "touhou_little_maid:wchess",
+      "joy_type": "Gomoku",
+      "height": 0.0,
+      "y_rot": 0.0,
+      "seat_out": 2.2
+    },
+    {
+      "id": "touhou_little_maid:bookshelf",
+      "joy_type": "Bookshelf",
+      "height": 0.375,
+      "y_rot": -90.0,
+      "seat_out": 0.0
+    },
+    {
+      "id": "touhou_little_maid:computer",
+      "joy_type": "Computer",
+      "height": 1.0,
+      "y_rot": 180.0,
+      "seat_out": 0.0
+    },
+    {
+      "id": "touhou_little_maid:keyboard",
+      "joy_type": "Keyboard",
+      "height": 0.625,
+      "y_rot": 0.0,
+      "seat_out": 0.0
+    }
+  ]
+}

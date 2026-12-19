@@ -1,0 +1,117 @@
+recipes:
+  touhou_little_maid:black_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:black_dye
+    result:
+      id: touhou_little_maid:black_maid_bed
+      count: 1
+  touhou_little_maid:blue_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:blue_dye
+    result:
+      id: touhou_little_maid:blue_maid_bed
+      count: 1
+  touhou_little_maid:chair:
+    type: shaped
+    pattern:
+      - WWW
+      - IPI
+    ingredients:
+      I: minecraft:iron_ingot
+      P: "#minecraft:planks"
+      W: "#minecraft:wool"
+    result:
+      id: touhou_little_maid:chair
+      count: 1
+  touhou_little_maid:chair_show:
+    type: shaped
+    pattern:
+      - " R "
+      - WWW
+      - IPI
+    ingredients:
+      I: minecraft:iron_ingot
+      P: "#minecraft:planks"
+      R: minecraft:redstone
+      W: "#minecraft:wool"
+    result:
+      id: touhou_little_maid:chair_show
+      count: 1
+  touhou_little_maid:entity_id_copy:
+    type: shapeless
+    ingredients:
+      - minecraft:leather
+      - minecraft:paper
+    result:
+      id: touhou_little_maid:entity_id_copy
+      count: 1
+  touhou_little_maid:green_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:green_dye
+    result:
+      id: touhou_little_maid:green_maid_bed
+      count: 1
+  touhou_little_maid:hakurei_gohei:
+    type: shaped
+    pattern:
+      - "  D"
+      - " SP"
+      - "S P"
+    ingredients:
+      D: minecraft:diamond
+      P: minecraft:paper
+      S: minecraft:stick
+    result:
+      id: touhou_little_maid:hakurei_gohei
+      count: 1
+  touhou_little_maid:pink_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:pink_dye
+    result:
+      id: touhou_little_maid:pink_maid_bed
+      count: 1
+  touhou_little_maid:purple_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:purple_dye
+    result:
+      id: touhou_little_maid:purple_maid_bed
+      count: 1
+  touhou_little_maid:sanae_gohei:
+    type: shaped
+    pattern:
+      - " PD"
+      - " SP"
+      - "S  "
+    ingredients:
+      D: minecraft:diamond
+      P: minecraft:paper
+      S: minecraft:stick
+    result:
+      id: touhou_little_maid:sanae_gohei
+      count: 1
+  touhou_little_maid:white_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:white_dye
+    result:
+      id: touhou_little_maid:white_maid_bed
+      count: 1
+  touhou_little_maid:yellow_maid_bed_from_dye:
+    type: shapeless
+    ingredients:
+      - "#touhou_little_maid:maid_bed"
+      - minecraft:yellow_dye
+    result:
+      id: touhou_little_maid:yellow_maid_bed
+      count: 1

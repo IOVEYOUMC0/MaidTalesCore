@@ -1,0 +1,321 @@
+items:
+  touhou_little_maid:maid_beacon_down_display:
+    data:
+      item_name: "<!i>maid_beacon_down"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_beacon_down
+  touhou_little_maid:maid_beacon_up_display:
+    data:
+      item_name: "<!i>maid_beacon_up"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_beacon_up
+  touhou_little_maid:scarecrow_lower_display:
+    data:
+      item_name: "<!i>scarecrow_lower"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/scarecrow_lower
+  touhou_little_maid:scarecrow_upper_display:
+    data:
+      item_name: "<!i>scarecrow_upper"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/scarecrow_upper
+  touhou_little_maid:model_switcher_display:
+    data:
+      item_name: "<!i>model_switcher"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/model_switcher
+  touhou_little_maid:maid_grave_overworld_main_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/main
+  touhou_little_maid:maid_grave_overworld_bone6_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone6
+  touhou_little_maid:maid_grave_overworld_bone7_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone7
+  touhou_little_maid:maid_grave_overworld_bone10_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone10
+  touhou_little_maid:maid_grave_overworld_bone11_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone11
+  touhou_little_maid:maid_grave_overworld_bone_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone
+  touhou_little_maid:maid_grave_overworld_bone2_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone2
+  touhou_little_maid:maid_grave_overworld_bone3_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone3
+  touhou_little_maid:maid_grave_overworld_bone4_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/overworld/bone4
+  touhou_little_maid:maid_grave_nether_main_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/main
+  touhou_little_maid:maid_grave_nether_bone6_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone6
+  touhou_little_maid:maid_grave_nether_bone7_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone7
+  touhou_little_maid:maid_grave_nether_bone10_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone10
+  touhou_little_maid:maid_grave_nether_bone11_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone11
+  touhou_little_maid:maid_grave_nether_bone_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone
+  touhou_little_maid:maid_grave_nether_bone2_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone2
+  touhou_little_maid:maid_grave_nether_bone3_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone3
+  touhou_little_maid:maid_grave_nether_bone4_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/nether/bone4
+  touhou_little_maid:maid_grave_end_main_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/main
+  touhou_little_maid:maid_grave_end_bone6_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone6
+  touhou_little_maid:maid_grave_end_bone7_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone7
+  touhou_little_maid:maid_grave_end_bone10_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone10
+  touhou_little_maid:maid_grave_end_bone11_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone11
+  touhou_little_maid:maid_grave_end_bone_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone
+  touhou_little_maid:maid_grave_end_bone2_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone2
+  touhou_little_maid:maid_grave_end_bone3_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone3
+  touhou_little_maid:maid_grave_end_bone4_display:
+    data:
+      item_name: "<!i><lang:entity.touhou_little_maid.tombstone>"
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/maid_grave/end/bone4
+  touhou_little_maid:snack_cabinet_half_display:
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/snack_cabinet_half
+  touhou_little_maid:snack_cabinet_full_display:
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/snack_cabinet_full
+  touhou_little_maid:snack_cabinet_display:
+    model:
+      type: minecraft:model
+      path: touhou_little_maid:block/snack_cabinet
+  touhou_little_maid:gomoku_piece_black:
+    data:
+      item_name: "<!i>gomoku_piece_black"
+    model: touhou_little_maid:item/gomoku_piece_black
+  touhou_little_maid:gomoku_piece_white:
+    data:
+      item_name: "<!i>gomoku_piece_white"
+    model: touhou_little_maid:item/gomoku_piece_white
+  touhou_little_maid:cchess_piece_shuai_red:
+    data:
+      item_name: "<!i>cchess_piece_shuai_red"
+    model: touhou_little_maid:item/cchess_piece_shuai_red
+  touhou_little_maid:cchess_piece_shi_red:
+    data:
+      item_name: "<!i>cchess_piece_shi_red"
+    model: touhou_little_maid:item/cchess_piece_shi_red
+  touhou_little_maid:cchess_piece_xiang_red:
+    data:
+      item_name: "<!i>cchess_piece_xiang_red"
+    model: touhou_little_maid:item/cchess_piece_xiang_red
+  touhou_little_maid:cchess_piece_ma_red:
+    data:
+      item_name: "<!i>cchess_piece_ma_red"
+    model: touhou_little_maid:item/cchess_piece_ma_red
+  touhou_little_maid:cchess_piece_ju_red:
+    data:
+      item_name: "<!i>cchess_piece_ju_red"
+    model: touhou_little_maid:item/cchess_piece_ju_red
+  touhou_little_maid:cchess_piece_pao_red:
+    data:
+      item_name: "<!i>cchess_piece_pao_red"
+    model: touhou_little_maid:item/cchess_piece_pao_red
+  touhou_little_maid:cchess_piece_bing_red:
+    data:
+      item_name: "<!i>cchess_piece_bing_red"
+    model: touhou_little_maid:item/cchess_piece_bing_red
+  touhou_little_maid:cchess_piece_jiang_black:
+    data:
+      item_name: "<!i>cchess_piece_jiang_black"
+    model: touhou_little_maid:item/cchess_piece_jiang_black
+  touhou_little_maid:cchess_piece_shi_black:
+    data:
+      item_name: "<!i>cchess_piece_shi_black"
+    model: touhou_little_maid:item/cchess_piece_shi_black
+  touhou_little_maid:cchess_piece_xiang_black:
+    data:
+      item_name: "<!i>cchess_piece_xiang_black"
+    model: touhou_little_maid:item/cchess_piece_xiang_black
+  touhou_little_maid:cchess_piece_ma_black:
+    data:
+      item_name: "<!i>cchess_piece_ma_black"
+    model: touhou_little_maid:item/cchess_piece_ma_black
+  touhou_little_maid:cchess_piece_ju_black:
+    data:
+      item_name: "<!i>cchess_piece_ju_black"
+    model: touhou_little_maid:item/cchess_piece_ju_black
+  touhou_little_maid:cchess_piece_pao_black:
+    data:
+      item_name: "<!i>cchess_piece_pao_black"
+    model: touhou_little_maid:item/cchess_piece_pao_black
+  touhou_little_maid:cchess_piece_zu_black:
+    data:
+      item_name: "<!i>cchess_piece_zu_black"
+    model: touhou_little_maid:item/cchess_piece_zu_black
+  touhou_little_maid:wchess_piece_king_white:
+    data:
+      item_name: "<!i>wchess_piece_king_white"
+    model: touhou_little_maid:item/wchess_piece_king_white
+  touhou_little_maid:wchess_piece_queen_white:
+    data:
+      item_name: "<!i>wchess_piece_queen_white"
+    model: touhou_little_maid:item/wchess_piece_queen_white
+  touhou_little_maid:wchess_piece_rook_white:
+    data:
+      item_name: "<!i>wchess_piece_rook_white"
+    model: touhou_little_maid:item/wchess_piece_rook_white
+  touhou_little_maid:wchess_piece_bishop_white:
+    data:
+      item_name: "<!i>wchess_piece_bishop_white"
+    model: touhou_little_maid:item/wchess_piece_bishop_white
+  touhou_little_maid:wchess_piece_knight_white:
+    data:
+      item_name: "<!i>wchess_piece_knight_white"
+    model: touhou_little_maid:item/wchess_piece_knight_white
+  touhou_little_maid:wchess_piece_pawn_white:
+    data:
+      item_name: "<!i>wchess_piece_pawn_white"
+    model: touhou_little_maid:item/wchess_piece_pawn_white
+  touhou_little_maid:wchess_piece_king_black:
+    data:
+      item_name: "<!i>wchess_piece_king_black"
+    model: touhou_little_maid:item/wchess_piece_king_black
+  touhou_little_maid:wchess_piece_queen_black:
+    data:
+      item_name: "<!i>wchess_piece_queen_black"
+    model: touhou_little_maid:item/wchess_piece_queen_black
+  touhou_little_maid:wchess_piece_rook_black:
+    data:
+      item_name: "<!i>wchess_piece_rook_black"
+    model: touhou_little_maid:item/wchess_piece_rook_black
+  touhou_little_maid:wchess_piece_bishop_black:
+    data:
+      item_name: "<!i>wchess_piece_bishop_black"
+    model: touhou_little_maid:item/wchess_piece_bishop_black
+  touhou_little_maid:wchess_piece_knight_black:
+    data:
+      item_name: "<!i>wchess_piece_knight_black"
+    model: touhou_little_maid:item/wchess_piece_knight_black
+  touhou_little_maid:wchess_piece_pawn_black:
+    data:
+      item_name: "<!i>wchess_piece_pawn_black"
+    model: touhou_little_maid:item/wchess_piece_pawn_black
+  touhou_little_maid:wchess_select:
+    data:
+      item_name: "<!i>wchess_select"
+    model: touhou_little_maid:item/wchess_select

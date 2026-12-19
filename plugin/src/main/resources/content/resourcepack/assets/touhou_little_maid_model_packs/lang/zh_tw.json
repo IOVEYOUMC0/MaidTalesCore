@@ -1,0 +1,14 @@
+{
+  "maid_pack.authors_and_credits.name": "作者丨貢獻者",
+  "maid_pack.authors_and_credits.desc": "作者與貢獻者的原創角色",
+  "maid_pack.geckolib.name": "Geckolib 模型",
+  "maid_pack.geckolib.desc": "使用基岩版動畫的模型",
+  "maid_pack.minecraft_15th.name": "Minecraft 模型包",
+  "maid_pack.minecraft_15th.desc": "有關於 Minecraft 相關的模型",
+  "pack.touhou_little_maid.maid.name": "東方 Project 模型",
+  "pack.touhou_little_maid.maid.desc": "預設模型",
+  "pack.touhou_little_maid_old.maid.name": "東方 Project 模型",
+  "pack.touhou_little_maid_old.maid.desc": "舊作角色",
+  "maid_pack.touhou_little_maid_seihou.name": "西方 Project 模型",
+  "maid_pack.touhou_little_maid_seihou.desc": "西方 Project 的角色"
+}
