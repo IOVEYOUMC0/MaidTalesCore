@@ -16,50 +16,6 @@ import java.util.zip.ZipOutputStream;
 import static org.junit.jupiter.api.Assertions.*;
 
 final class ImportedSoundPacksTest {
-    @Test void sameVersionRebrandOnlyReplacesStockTitles(@TempDir Path path) throws IOException {
-        for (String locale : java.util.List.of("en_us", "zh_cn")) {
-            Path source = Path.of("build/resources/main/content/resourcepack/assets/xiaomengmaid/lang", locale + ".json");
-            Path installed = path.resolve(locale + ".json");
-            JsonObject old = new JsonObject();
-            boolean zh = locale.equals("zh_cn");
-            old.addProperty("xiaomengmaid.gui.status.header", zh ? "小萌女仆（XiaoMengMaid）" : "XiaoMengMaid");
-            old.addProperty("xiaomengmaid.gui.hub.title", zh ? "小萌女仆 · 主菜单" : "XiaoMengMaid · Main Menu");
-            old.addProperty("xiaomengmaid.gui.help.title", "Local help");
-            Files.writeString(installed, old.toString());
-            VoiceAssets.mergeLanguage(source, installed, true);
-            JsonObject updated = read(installed);
-            assertEquals("MaidTales", updated.get("xiaomengmaid.gui.status.header").getAsString());
-            assertEquals(zh ? "MaidTales · 主菜单" : "MaidTales · Main Menu",
-                    updated.get("xiaomengmaid.gui.hub.title").getAsString());
-            assertEquals("Local help", updated.get("xiaomengmaid.gui.help.title").getAsString());
-            assertTrue(updated.get("xiaomengmaid.gui.compat.title").getAsString().startsWith("MaidTales · "));
-            String once = Files.readString(installed);
-            VoiceAssets.mergeLanguage(source, installed, true);
-            assertEquals(once, Files.readString(installed));
-        }
-    }
-
-    @Test void upgradeLanguageKeepsCustomValues(@TempDir Path path) throws IOException {
-        Path source = path.resolve("en_us.json");
-        Path target = path.resolve("installed.json");
-        Files.writeString(source, """
-                {"xiaomengmaid.gui.sound.click":"Select","xiaomengmaid.gui.sound.preview":"Preview",
-                 "xiaomengmaid.gui.sound.selected":"Selected","unrelated":"new"}
-                """);
-        Files.writeString(target, """
-                {"xiaomengmaid.gui.sound.click":"Click to switch","xiaomengmaid.gui.sound.selected":"Local","unrelated":"old"}
-                """);
-        VoiceAssets.mergeLanguage(source, target, true);
-        String once = Files.readString(target);
-        JsonObject updated = JsonParser.parseString(once).getAsJsonObject();
-        assertEquals("Local", updated.get("xiaomengmaid.gui.sound.selected").getAsString());
-        assertEquals("old", updated.get("unrelated").getAsString());
-        assertEquals("Preview", updated.get("xiaomengmaid.gui.sound.preview").getAsString());
-        assertEquals("Select", updated.get("xiaomengmaid.gui.sound.click").getAsString());
-        VoiceAssets.mergeLanguage(source, target, true);
-        assertEquals(once, Files.readString(target));
-    }
-
     private static final Path AUDIO = Path.of("build/resources/main/content/resourcepack/assets/touhou_little_maid/sounds/maid/mode");
     @TempDir Path root;
 
@@ -72,7 +28,7 @@ final class ImportedSoundPacksTest {
     }
 
     private Path output() {
-        return root.resolve("content/resourcepack/assets/xiaomengmaid_voices");
+        return root.resolve("content/resourcepack/assets/maidtales_voices");
     }
 
     private JsonObject read(Path file) throws IOException {
@@ -111,7 +67,7 @@ final class ImportedSoundPacksTest {
     private Path clip(String key) throws IOException {
         JsonObject index = read(output().resolve("sounds.json"));
         String id = index.getAsJsonObject(key).getAsJsonArray("sounds").get(0).getAsString();
-        assertTrue(id.startsWith("xiaomengmaid_voices:clip/"));
+        assertTrue(id.startsWith("maidtales_voices:clip/"));
         return output().resolve("sounds").resolve(id.substring(id.indexOf(':') + 1) + ".ogg");
     }
 
@@ -124,7 +80,7 @@ final class ImportedSoundPacksTest {
         assertEquals(Set.of("acme.a-b", "other", "default", "littlemaid_peco"), install());
         JsonObject data = read(manifest());
         assertEquals("测试包", data.getAsJsonObject("acme.a-b").get("name").getAsString());
-        assertEquals("xiaomengmaid_voices:acme.a-b/maid.mode.idle",
+        assertEquals("maidtales_voices:acme.a-b/maid.mode.idle",
                 data.getAsJsonObject("acme.a-b").getAsJsonObject("events").get("maid.mode.idle").getAsString());
         var index = read(output().resolve("sounds.json"));
         assertEquals(2, index.getAsJsonObject("acme.a-b/maid.mode.farm").getAsJsonArray("sounds").size());
@@ -133,6 +89,72 @@ final class ImportedSoundPacksTest {
         assertEquals(clip("other/maid.ai.hurt_fire"), clip("other/maid.credit"));
         assertEquals(-1, Files.mismatch(source, clip("other/maid.mode.danmaku_attack")));
         for (String key : index.keySet()) assertTrue(Files.isRegularFile(clip(key)));
+    }
+
+    private Path legacyInstall() throws IOException {
+        Path source = directory("acme");
+        Path old = output().resolveSibling("xiaomengmaid_voices");
+        String digest = VoiceAssets.hash(Files.readAllBytes(source));
+        Path clip = Files.copy(source, Files.createDirectories(old.resolve("sounds/clip")).resolve(digest + ".ogg"));
+        Path index = Files.writeString(old.resolve("sounds.json"), """
+                {"acme/maid.mode.idle":{"sounds":["xiaomengmaid_voices:clip/%s"]}}
+                """.formatted(digest));
+        Files.createDirectories(manifest().getParent());
+        Files.writeString(manifest(), """
+                {"acme":{"name":"Acme","events":{"maid.mode.idle":"xiaomengmaid_voices:acme/maid.mode.idle"}}}
+                """);
+        Files.writeString(manifest().resolveSibling("imported-sounds.files"),
+                digest + ".ogg\n" + VoiceAssets.hash(Files.readAllBytes(index)) + ".json");
+        return clip;
+    }
+
+    @Test
+    void migratesLegacyNamespaceAfterSuccessfulPublicationOnly() throws Exception {
+        Path old = legacyInstall();
+        Path namespace = output().resolveSibling("xiaomengmaid_voices");
+        Path receipt = manifest().resolveSibling("imported-sounds.files");
+        Path conflict = Files.copy(old, Files.createDirectories(output().resolve("sounds/clip")).resolve(old.getFileName()));
+        String original = Files.readString(manifest());
+        assertThrows(IOException.class, this::install);
+        assertEquals(original, Files.readString(manifest()));
+        assertTrue(Files.exists(old));
+        assertTrue(Files.exists(receipt));
+        Files.delete(conflict);
+
+        assertTrue(install().contains("acme"));
+        assertEquals("maidtales_voices:acme/maid.mode.idle",
+                read(manifest()).getAsJsonObject("acme").getAsJsonObject("events").get("maid.mode.idle").getAsString());
+        assertEquals(-1, Files.mismatch(AUDIO.resolve("idle1.ogg"), clip("acme/maid.mode.idle")));
+        assertFalse(Files.exists(namespace));
+        assertFalse(Files.exists(receipt));
+        String once = Files.readString(manifest());
+        install();
+        assertEquals(once, Files.readString(manifest()));
+        assertTrue(Files.exists(clip("acme/maid.mode.idle")));
+    }
+
+    @Test
+    void keepsEditedLegacyIndexAndItsAudio() throws Exception {
+        Path old = legacyInstall();
+        Path index = output().resolveSibling("xiaomengmaid_voices/sounds.json");
+        Files.writeString(index, "{\"local\":{}}");
+        install();
+        assertEquals("{\"local\":{}}", Files.readString(index));
+        assertTrue(Files.exists(old));
+        assertTrue(Files.exists(clip("acme/maid.mode.idle")));
+    }
+
+    @Test
+    void disabledDuringMigrationRetainsEditedAndUnmanagedClips() throws Exception {
+        Path old = legacyInstall();
+        Files.writeString(old, "edited");
+        Path user = Files.writeString(old.resolveSibling("local.ogg"), "local");
+        install("acme");
+        assertEquals("edited", Files.readString(old));
+        assertEquals("local", Files.readString(user));
+        assertFalse(Files.exists(output().resolveSibling("xiaomengmaid_voices/sounds.json")));
+        assertFalse(Files.exists(output()));
+        assertTrue(read(manifest()).isEmpty());
     }
 
     @Test

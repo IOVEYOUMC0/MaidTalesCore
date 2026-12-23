@@ -1,9 +1,8 @@
 package io.github.tlm.folia.open;
 
-import com.google.gson.GsonBuilder;
-import com.google.gson.JsonParser;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.DirectoryNotEmptyException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
@@ -27,29 +26,44 @@ final class VoiceAssets {
         }
     }
 
-    static void publish(Path content, Path runtime, Path staging, Set<String> clips, String index, String manifest)
-            throws IOException {
-        Path record = runtime.resolve("imported-sounds.files");
-        Path published = runtime.resolve("imported-sounds.json");
+    private static Set<String> readReceipt(Path record) throws IOException {
         var owned = new TreeSet<String>();
-        if (Files.exists(record, NOFOLLOW_LINKS)) {
+        if (!Files.notExists(record, NOFOLLOW_LINKS)) {
             if (!Files.isRegularFile(record, NOFOLLOW_LINKS)) throw new IOException("Invalid voice asset record");
             for (String entry : Files.readAllLines(record)) {
                 if (!entry.matches("[0-9a-f]{64}\\.(ogg|json)")) throw new IOException("Invalid voice receipt: " + entry);
                 owned.add(entry);
             }
         }
+        return owned;
+    }
+
+    private static Path clipDirectory(Path content, String namespace, boolean create) throws IOException {
+        if (!Files.isDirectory(content, NOFOLLOW_LINKS)) throw new IOException("Invalid voice asset root: " + content);
+        Path dir = content;
+        for (String part : new String[]{"resourcepack", "assets", namespace, "sounds", "clip"}) {
+            dir = dir.resolve(part);
+            if (Files.notExists(dir, NOFOLLOW_LINKS)) {
+                if (create) Files.createDirectory(dir);
+            } else if (!Files.isDirectory(dir, NOFOLLOW_LINKS)) {
+                throw new IOException("Invalid voice asset directory: " + dir);
+            }
+        }
+        return dir;
+    }
+
+    static void publish(Path content, Path runtime, Path staging, Set<String> clips, String index, String manifest)
+            throws IOException {
+        // 同一音频在不同命名空间的摘要相同。旧回执不能作为覆盖或删除新目录文件的凭证。
+        Path record = runtime.resolve(ImportedSoundPacks.NAMESPACE + ".files");
+        Path published = runtime.resolve("imported-sounds.json");
+        var owned = readReceipt(record);
         if (clips.isEmpty() && owned.isEmpty()) {
             write(published, manifest);
             return;
         }
 
-        Path dir = content;
-        for (String part : new String[]{"resourcepack", "assets", ImportedSoundPacks.NAMESPACE, "sounds", "clip"}) {
-            dir = dir.resolve(part);
-            if (!Files.exists(dir, NOFOLLOW_LINKS)) Files.createDirectory(dir);
-            if (!Files.isDirectory(dir, NOFOLLOW_LINKS)) throw new IOException("Invalid voice asset directory: " + dir);
-        }
+        Path dir = clipDirectory(content, ImportedSoundPacks.NAMESPACE, true);
         Path catalog = dir.getParent().getParent().resolve("sounds.json");
         String old = null;
         if (Files.exists(catalog, NOFOLLOW_LINKS)) {
@@ -92,50 +106,45 @@ final class VoiceAssets {
         }
 
         owned.removeAll(next);
+        removeClips(dir, owned);
+        write(record, String.join("\n", next));
+    }
+
+    private static void removeClips(Path dir, Set<String> owned) throws IOException {
         for (String stale : owned) {
             if (!stale.endsWith(".ogg")) continue;
             Path target = dir.resolve(stale);
             if (Files.isRegularFile(target, NOFOLLOW_LINKS) && Files.size(target) <= ImportedSoundPacks.MAX_CLIP
                     && stale.equals(hash(Files.readAllBytes(target)) + ".ogg")) Files.delete(target);
         }
-        write(record, String.join("\n", next));
     }
 
-    /** 只补新键和明确的旧默认文案，保留服主对同名键的自定义。 */
-    static void mergeLanguage(Path bundled, Path installed, boolean gui) throws IOException {
-        String file = bundled.getFileName().toString();
-        if (!(file.equals("zh_cn.json") || file.equals("en_us.json"))
-                || !Files.isRegularFile(installed, NOFOLLOW_LINKS)) return;
-        boolean zh = file.equals("zh_cn.json");
-        var current = JsonParser.parseString(Files.readString(installed)).getAsJsonObject();
-        var source = JsonParser.parseString(Files.readString(bundled)).getAsJsonObject();
-        boolean changed = false;
-        for (var entry : source.entrySet()) {
-            String key = entry.getKey();
-            String old = null;
-            if (gui) {
-                old = switch (key) {
-                    case "xiaomengmaid.gui.status.header" -> zh ? "小萌女仆（XiaoMengMaid）" : "XiaoMengMaid";
-                    case "xiaomengmaid.gui.hub.title" -> zh ? "小萌女仆 · 主菜单" : "XiaoMengMaid · Main Menu";
-                    case "xiaomengmaid.gui.help.title" -> zh ? "小萌女仆 · 帮助" : "XiaoMengMaid · Help";
-                    case "xiaomengmaid.gui.compat.title" -> zh ? "小萌女仆 · 兼容性" : "XiaoMengMaid · Compatibility";
-                    case "xiaomengmaid.gui.maid-config.sound-freq-desc" ->
-                            zh ? "女仆播放语音与环境音的概率和音量" : "Maid voice and ambient sound frequency and volume";
-                    case "xiaomengmaid.gui.sound.click" -> zh ? "点击切换" : "Click to switch";
-                    default -> null;
-                };
-                if (old == null && !key.startsWith("xiaomengmaid.gui.sound.")
-                        && !key.startsWith("xiaomengmaid.gui.status.compat.vd-")
-                        && !key.equals("xiaomengmaid.gui.hub.compat-details")) continue;
-            } else if (!key.startsWith("subtitle.touhou_little_maid.maid.peco.")) continue;
-            if (!current.has(key) || (old != null && current.get(key).isJsonPrimitive()
-                    && old.equals(current.get(key).getAsString()))) {
-                current.add(key, entry.getValue());
-                changed = true;
+    /** 新清单和停用选择均已落盘后才清理旧目录。保留手改索引及其可能引用的全部音频。 */
+    static void retireLegacy(Path content, Path runtime) throws IOException {
+        Path record = runtime.resolve("imported-sounds.files");
+        if (Files.notExists(record, NOFOLLOW_LINKS)) return;
+        var owned = readReceipt(record);
+        if (!owned.isEmpty()) {
+            Path dir = clipDirectory(content, "xiaomengmaid_voices", false);
+            Path namespace = dir.getParent().getParent();
+            Path catalog = namespace.resolve("sounds.json");
+            if (!Files.notExists(catalog, NOFOLLOW_LINKS)) {
+                if (!Files.isRegularFile(catalog, NOFOLLOW_LINKS)
+                        || !owned.contains(hash(Files.readAllBytes(catalog)) + ".json")) {
+                    throw new IOException("Unrecognized or edited voice index: " + catalog);
+                }
+                Files.delete(catalog);
+            }
+            removeClips(dir, owned);
+            for (Path folder : new Path[]{dir, dir.getParent(), namespace}) {
+                try {
+                    Files.deleteIfExists(folder);
+                } catch (DirectoryNotEmptyException ignored) {
+                    break;
+                }
             }
         }
-        if (changed) PackSettings.write(installed,
-                new GsonBuilder().disableHtmlEscaping().setPrettyPrinting().create().toJson(current) + "\n");
+        Files.deleteIfExists(record);
     }
 
     private static void write(Path file, String value) throws IOException {

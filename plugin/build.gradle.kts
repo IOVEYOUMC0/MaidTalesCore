@@ -19,6 +19,7 @@ dependencies {
     implementation(project(":tlm-folia-api"))
     implementation(project(":tlm-paper-api"))
     implementation(project(":molang"))
+    testImplementation("io.papermc.paper:paper-api:${property("paperApiVersion")}")
     testImplementation("org.joml:joml:1.10.8") { isTransitive = false }
     testImplementation("org.junit.jupiter:junit-jupiter:5.12.2")
     testImplementation("com.google.code.gson:gson:2.14.0")

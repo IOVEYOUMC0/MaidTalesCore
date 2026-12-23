@@ -63,8 +63,12 @@ final class PackMenu implements Listener {
     }
 
     static boolean allowed(CommandSender sender) {
-        return sender.hasPermission("maidtalescore.admin")
-                || sender.hasPermission("xiaomengmaidlib.admin") || sender.isOp();
+        boolean current = sender.hasPermission(OpenPlugin.ADMIN);
+        boolean legacy = sender.hasPermission(OpenPlugin.LEGACY_ADMIN);
+        // OP 的默认授权由 Bukkit 处理，任一节点的显式拒绝优先。
+        if (!current && sender.isPermissionSet(OpenPlugin.ADMIN)) return false;
+        if (!legacy && sender.isPermissionSet(OpenPlugin.LEGACY_ADMIN)) return false;
+        return current || legacy;
     }
 
     void open(Player player) {

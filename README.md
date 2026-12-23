@@ -15,7 +15,7 @@
 | CraftEngine 内容 | `plugins/CraftEngine/resources/touhou_little_maid/` |
 | BetterModel 模型 | `plugins/BetterModel/models/touhou_little_maid/` |
 
-管理员可用 `/maidtalescore packs` 切换模型和声音包，改动在完整重启后生效。`/maidtalescore reload` 用于重新释放模型、运行时清单并请求 BetterModel 重载。保留 `/tlmlib` 和 `/xiaomenglib` 命令。授权节点为 `maidtalescore.admin`，原有 `xiaomengmaidlib.admin` 继续有效。
+管理员可用 `/maidtalescore packs` 切换模型和声音包，改动在完整重启后生效。`/maidtalescore reload` 用于重新释放模型、运行时清单并请求 BetterModel 重载。保留 `/tlmlib` 和 `/xiaomenglib` 命令。授权节点为 `maidtalescore.admin`，原有 `xiaomengmaidlib.admin` 继续有效。两者默认授予 OP，任一节点被显式拒绝时均拒绝。
 
 ### 从旧版升级
 

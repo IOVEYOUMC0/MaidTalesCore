@@ -26,6 +26,9 @@ import java.util.Map;
  */
 public final class OpenPlugin extends JavaPlugin {
 
+    static final String ADMIN = "maidtalescore.admin";
+    static final String LEGACY_ADMIN = "xiaomengmaidlib.admin";
+
     private final Object previewLock = new Object();
     private volatile GarageKitPreviewService previews;
 
@@ -79,7 +82,7 @@ public final class OpenPlugin extends JavaPlugin {
                 event -> event.registrar().register("tlmlib", messages.raw("command.description"),
                         java.util.List.of("maidtalescore", "xiaomenglib"), new TlmLibCommand(this, packMenu, messages)));
         var manager = getServer().getPluginManager();
-        for (String node : java.util.List.of("maidtalescore.admin", "xiaomengmaidlib.admin")) {
+        for (String node : java.util.List.of(ADMIN, LEGACY_ADMIN)) {
             if (manager.getPermission(node) == null) {
                 manager.addPermission(new org.bukkit.permissions.Permission(
                         node, messages.raw("command.permission"), org.bukkit.permissions.PermissionDefault.OP));

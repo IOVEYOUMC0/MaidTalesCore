@@ -161,13 +161,19 @@ public final class AssetsInstaller {
                         if ("content".equals(jarPrefix) && SoundAssetFilter.excluded(relative.toString(), disabledSounds)) {
                             continue;
                         }
+                        if ("content".equals(jarPrefix) && relative.getParent() != null
+                                && ClientResources.GUI_LANG.equals(relative.getParent().toString())) {
+                            ClientResources.installLanguage(entry, target);
+                            continue;
+                        }
+                        if ("content".equals(jarPrefix) && ChestLootConfig.PATH.equals(relative.toString())
+                                && ChestLootConfig.migrateLegacy(entry, destination)) {
+                            continue;
+                        }
                         if (current && copyMissingWhenCurrent && !overwriteWhenCurrent && Files.exists(destination)) {
                             if (relative.getParent() != null && LANGUAGE_PATH.equals(relative.getParent().toString())) {
                                 migrateScrollTooltip(legacyTooltips, entry, destination);
-                                VoiceAssets.mergeLanguage(entry, destination, false);
-                            } else if (relative.getParent() != null
-                                    && "resourcepack/assets/xiaomengmaid/lang".equals(relative.getParent().toString())) {
-                                VoiceAssets.mergeLanguage(entry, destination, true);
+                                ClientResources.mergeSubtitles(entry, destination);
                             }
                             continue;
                         }
@@ -187,6 +193,12 @@ public final class AssetsInstaller {
             }
             if ("content".equals(jarPrefix)) {
                 GarageKitAssets.install(jar.getPath("/"), target, selection);
+                ClientResources.migrateExtraLanguages(source, target, plugin.getLogger());
+                try {
+                    ClientResources.retireDialoguePack(source, target);
+                } catch (IOException error) {
+                    plugin.getLogger().warning("[资产] 保留旧气泡配置：" + error.getMessage());
+                }
             }
             if (runtimeManifest != null) {
                 PackSettings.write(target.resolve("tlm_models.json"), selection.manifest().toString());

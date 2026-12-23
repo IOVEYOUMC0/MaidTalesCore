@@ -24,6 +24,11 @@ final class TlmLibCommand implements BasicCommand {
     }
 
     @Override
+    public boolean canUse(CommandSender sender) {
+        return PackMenu.allowed(sender);
+    }
+
+    @Override
     public void execute(CommandSourceStack source, String[] args) {
         CommandSender sender = source.getSender();
         if (!PackMenu.allowed(sender)) {

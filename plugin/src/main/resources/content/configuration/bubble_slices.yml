@@ -1,0 +1,7 @@
+images:
+  maidtales:bubble_dialogue_slices:
+    file: touhou_little_maid:font/bubble_frame.png
+    grid-size: "1,6"
+    height: 24
+    ascent: 8
+    font: maidtales:bubble_dialogue

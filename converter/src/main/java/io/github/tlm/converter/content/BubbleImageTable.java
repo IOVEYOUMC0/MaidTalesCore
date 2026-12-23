@@ -24,6 +24,7 @@ final class BubbleImageTable {
     private static final String NS = ContentPackGenerator.NS;
     private static final int BUBBLE_HEIGHT = 16;
     private static final int BUBBLE_FRAME_HEIGHT = 36;
+    private static final int DIALOGUE_FRAME_HEIGHT = 24;
     private static final int BUBBLE_ASCENT = 8;
     private static final String EMOJI_DIR = "chat_bubble/maid_emoji";
 
@@ -50,6 +51,19 @@ final class BubbleImageTable {
         JsonObject root = new JsonObject();
         root.add("images", images);
         gen.writeConfig("bubble_images.yml", root);
+
+        // 单列一个配置文件，同版本安装也能补齐切片，不改写服主的表情配置。
+        JsonObject slices = new JsonObject();
+        JsonObject frame = new JsonObject();
+        frame.addProperty("file", NS + ":font/bubble_frame.png");
+        frame.addProperty("grid-size", "1,6");
+        frame.addProperty("height", DIALOGUE_FRAME_HEIGHT);
+        frame.addProperty("ascent", BUBBLE_ASCENT);
+        frame.addProperty("font", "maidtales:bubble_dialogue");
+        slices.add("maidtales:bubble_dialogue_slices", frame);
+        JsonObject dialogue = new JsonObject();
+        dialogue.add("images", slices);
+        gen.writeConfig("bubble_slices.yml", dialogue);
     }
 
     private static void add(JsonObject images, String id, String file, int height, int ascent) {

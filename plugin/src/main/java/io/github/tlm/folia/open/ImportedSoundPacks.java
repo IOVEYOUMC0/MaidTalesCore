@@ -23,7 +23,7 @@ import static java.nio.file.LinkOption.NOFOLLOW_LINKS;
 
 /** 读取模组的 {@code assets/<命名空间>/maid_sound.json} 与声音变体。ZIP 内资源只读。 */
 final class ImportedSoundPacks {
-    static final String NAMESPACE = "xiaomengmaid_voices";
+    static final String NAMESPACE = "maidtales_voices";
     static final int MAX_CLIP = 16 * 1024 * 1024;
     private static final int MAX_METADATA = 1024 * 1024;
     private static final Pattern FILE = Pattern.compile("([a-z_]+)\\d*\\.ogg");
@@ -76,6 +76,11 @@ final class ImportedSoundPacks {
             }
             loader.publish(content, runtime);
             PackSettings.writeApplied(runtime, PackSettings.Kind.SOUND, disabled);
+            try {
+                VoiceAssets.retireLegacy(content, runtime);
+            } catch (IOException error) {
+                log.warning("[音效] 已发布新声音包，保留无法安全清理的旧资源：" + error.getMessage());
+            }
             if (!loader.enabled.isEmpty()) log.info("[音效] 已导入 " + loader.enabled.size() + " 个声音包");
             var choices = new HashSet<>(SoundAssetFilter.DIRECTORIES.keySet());
             choices.addAll(loader.enabled.keySet());

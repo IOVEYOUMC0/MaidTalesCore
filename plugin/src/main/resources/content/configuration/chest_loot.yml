@@ -15,7 +15,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: chest_power_point
+                    maidtales:chest_loot_modifier: chest_power_point
           - type: empty
             weight: 2
   touhou_little_maid:chest/normal_backpack:
@@ -47,7 +47,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:fire_protect_bauble
             weight: 1
@@ -55,7 +55,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:projectile_protect_bauble
             weight: 1
@@ -63,7 +63,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:magic_protect_bauble
             weight: 1
@@ -71,7 +71,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:fall_protect_bauble
             weight: 1
@@ -79,7 +79,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:drown_protect_bauble
             weight: 1
@@ -87,7 +87,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:explosion_protect_bauble
             weight: 4
@@ -122,7 +122,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:nimble_fabric
             weight: 1
@@ -142,7 +142,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: bauble_random_enchant
+                    maidtales:chest_loot_modifier: bauble_random_enchant
           - type: item
             item: touhou_little_maid:ultramarine_orb_elixir
             weight: 2
@@ -225,7 +225,7 @@ loots:
               - type: apply_data
                 data:
                   pdc:
-                    xiaomengmaid:chest_loot_modifier: camera_damage
+                    maidtales:chest_loot_modifier: camera_damage
   touhou_little_maid:fishing/power_point:
     pools:
       - rolls: 1
