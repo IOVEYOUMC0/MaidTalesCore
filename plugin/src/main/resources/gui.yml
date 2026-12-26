@@ -1,0 +1,14 @@
+packs:
+  layout:
+    - "CCCCCCCCC"
+    - "CCCCCCCCC"
+    - "CCCCCCCCC"
+    - "CCCCCCCCC"
+    - "CCCCCCCCC"
+    - "P..M.S..N"
+  legend:
+    C: content
+    P: previous
+    M: models
+    S: sounds
+    N: next

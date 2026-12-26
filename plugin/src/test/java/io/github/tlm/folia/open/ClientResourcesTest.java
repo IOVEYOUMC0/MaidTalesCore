@@ -14,6 +14,17 @@ import static org.junit.jupiter.api.Assertions.*;
 final class ClientResourcesTest {
     private static final Path CONTENT = Path.of("build/resources/main/content");
 
+    @Test void packLayoutBindsSparseContentAndRejectsMissingOrDuplicateButtons() {
+        var legend = java.util.Map.of('M', "models", 'P', "previous", 'S', "sounds", 'N', "next", 'C', "content");
+        var layout = PackLayout.parse(java.util.List.of("M..CP.SNC"), legend);
+        assertEquals(java.util.List.of(3, 8), layout.content());
+        assertEquals(4, layout.previous());
+        assertEquals(0, layout.models());
+        assertThrows(IllegalArgumentException.class, () -> PackLayout.parse(java.util.List.of("MM.CP.SNC"), legend));
+        assertThrows(IllegalArgumentException.class, () -> PackLayout.parse(java.util.List.of("M...P.SN."), legend));
+        assertThrows(IllegalArgumentException.class, () -> PackLayout.parse(java.util.List.of("M...P.S.C"), legend));
+    }
+
     private static JsonObject read(Path path) throws IOException {
         return JsonParser.parseString(Files.readString(path)).getAsJsonObject();
     }
@@ -28,9 +39,12 @@ final class ClientResourcesTest {
             old.addProperty("maidtales.gui.status.header", zh ? "小萌女仆（XiaoMengMaid）" : "XiaoMengMaid");
             old.addProperty("maidtales.gui.hub.title", zh ? "小萌女仆 · 主菜单" : "XiaoMengMaid · Main Menu");
             old.addProperty("maidtales.gui.help.title", "Local help");
+            old.addProperty("maidtales.gui.config.modify-failed", zh ? "修改失败：{error}" : "Modify failed: {error}");
             Files.writeString(installed, old.toString());
             ClientResources.installLanguage(source, path);
             JsonObject updated = read(installed);
+            assertTrue(updated.get("maidtales.gui.config.modify-failed").getAsString().contains("%s"));
+            assertTrue(updated.has("maidtales.packs.title"));
             assertEquals("MaidTales", updated.get("maidtales.gui.status.header").getAsString());
             assertEquals(zh ? "MaidTales · 主菜单" : "MaidTales · Main Menu",
                     updated.get("maidtales.gui.hub.title").getAsString());

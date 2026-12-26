@@ -48,6 +48,10 @@ final class Messages {
     }
 
     Component component(String key) {
-        return Component.text(raw(key));
+        String value = raw(key);
+        if (key.startsWith("packs.") && value.equals(DEFAULTS.get(key))) {
+            return Component.translatable("maidtales." + key).fallback(value);
+        }
+        return Component.text(value);
     }
 }

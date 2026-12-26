@@ -1194,5 +1194,9 @@
   "subtitle.touhou_little_maid.maid.peco.mode.range_attack": "Maid Range Attack Sound",
   "subtitle.touhou_little_maid.maid.peco.mode.shears": "Maid Shears Sound",
   "subtitle.touhou_little_maid.maid.peco.mode.snow": "Maid Remove Snow Sound",
-  "subtitle.touhou_little_maid.maid.peco.mode.torch": "Maid Torch Sound"
+  "subtitle.touhou_little_maid.maid.peco.mode.torch": "Maid Torch Sound",
+  "task.touhou_little_maid.steal_edible": "Sneak a Snack",
+  "task.touhou_little_maid.steal_edible.desc": "Look for nearby cakes, sweet berries or glow berries to eat.",
+  "tooltips.touhou_little_maid.wireless_io.status.io_mode": "Mode: %s",
+  "tooltips.touhou_little_maid.wireless_io.status.filter_mode": "Filter: %s"
 }

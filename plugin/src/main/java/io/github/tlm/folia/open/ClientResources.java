@@ -107,6 +107,16 @@ final class ClientResources {
         for (var entry : source.entrySet()) {
             String key = entry.getKey();
             String old = switch (key) {
+                case "maidtales.gui.config.modify-failed" ->
+                        zh ? "修改失败：{error}" : "Modify failed: {error}";
+                case "maidtales.gui.maid-config.supported" ->
+                        zh ? "已支持：拾取、家、日程、模型、改名、饰品、坐下" : "Supported: pickup, home, schedule, model, rename, baubles, sitting";
+                case "maidtales.gui.maid.unsupported-1" ->
+                        zh ? "开关门、栅栏门、攀爬、声音频率、聊天气泡、" : "Doors, fence gates, climbing, sound frequency, chat bubbles,";
+                case "maidtales.gui.maid.unsupported-2" ->
+                        zh ? "拾取类型与背包功能均可在对应按钮中配置。" : "pickup type and backpack features are configured via their buttons.";
+                case "maidtales.gui.maid-attack-list.click-hint" ->
+                        zh ? "点击切换：默认 → 敌意 → 友好 → 默认" : "Click to cycle: Default → Hostile → Friendly → Default";
                 case "maidtales.gui.status.header" ->
                         zh ? "小萌女仆（XiaoMengMaid）" : "XiaoMengMaid";
                 case "maidtales.gui.hub.title" ->
@@ -138,7 +148,10 @@ final class ClientResources {
         boolean changed = false;
         for (var entry : read(bundled).entrySet()) {
             String key = entry.getKey();
-            if (key.startsWith("subtitle.touhou_little_maid.maid.peco.") && !current.has(key)) {
+            if ((key.startsWith("subtitle.touhou_little_maid.maid.peco.")
+                    || key.equals("task.touhou_little_maid.steal_edible")
+                    || key.equals("task.touhou_little_maid.steal_edible.desc")
+                    || key.startsWith("tooltips.touhou_little_maid.wireless_io.status.")) && !current.has(key)) {
                 current.add(key, entry.getValue());
                 changed = true;
             }

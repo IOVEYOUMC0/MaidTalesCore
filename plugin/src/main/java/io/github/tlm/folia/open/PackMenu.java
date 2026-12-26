@@ -26,11 +26,7 @@ import java.util.Set;
 
 final class PackMenu implements Listener {
 
-    private static final int PAGE_SIZE = 45;
-    private static final int PREVIOUS = 45;
-    private static final int MODELS = 48;
-    private static final int SOUNDS = 50;
-    private static final int NEXT = 53;
+    private final PackLayout layout;
 
     private record Entry(Kind kind, String id, boolean configuredDisabled, boolean appliedDisabled) {
     }
@@ -43,9 +39,9 @@ final class PackMenu implements Listener {
         final Inventory inventory;
         boolean busy;
 
-        Session(Page page, Component title) {
+        Session(Page page, Component title, int size) {
             this.page = page;
-            inventory = Bukkit.createInventory(this, 54, title);
+            inventory = Bukkit.createInventory(this, size, title);
         }
 
         @Override
@@ -60,6 +56,7 @@ final class PackMenu implements Listener {
     PackMenu(OpenPlugin plugin, Messages messages) {
         this.plugin = plugin;
         this.messages = messages;
+        this.layout = PackLayout.load(plugin);
     }
 
     static boolean allowed(CommandSender sender) {
@@ -91,13 +88,14 @@ final class PackMenu implements Listener {
         }
         int slot = event.getRawSlot();
         Page page = session.page;
-        if (slot >= 0 && slot < page.entries.size()) {
-            refresh(player, session, page.kind, page.number, page.entries.get(slot));
-        } else if (slot == MODELS || slot == SOUNDS) {
-            refresh(player, session, slot == MODELS ? Kind.MODEL : Kind.SOUND, 0, null);
-        } else if (slot == PREVIOUS && page.number > 0) {
+        int index = layout.content().indexOf(slot);
+        if (index >= 0 && index < page.entries.size()) {
+            refresh(player, session, page.kind, page.number, page.entries.get(index));
+        } else if (slot == layout.models() || slot == layout.sounds()) {
+            refresh(player, session, slot == layout.models() ? Kind.MODEL : Kind.SOUND, 0, null);
+        } else if (slot == layout.previous() && page.number > 0) {
             refresh(player, session, page.kind, page.number - 1, null);
-        } else if (slot == NEXT && page.number < page.last) {
+        } else if (slot == layout.next() && page.number < page.last) {
             refresh(player, session, page.kind, page.number + 1, null);
         }
     }
@@ -148,10 +146,10 @@ final class PackMenu implements Listener {
         Set<String> applied = PackSettings.applied(runtime, kind);
         List<String> ids = (kind == Kind.MODEL ? ModelAssetFilter.packIds(plugin, configured) : AssetsInstaller.soundPackIds())
                 .stream().sorted().toList();
-        int last = Math.max(0, (ids.size() - 1) / PAGE_SIZE);
+        int last = Math.max(0, (ids.size() - 1) / layout.content().size());
         int page = Math.min(requested, last);
-        int start = page * PAGE_SIZE;
-        var entries = ids.subList(start, Math.min(ids.size(), start + PAGE_SIZE)).stream()
+        int start = page * layout.content().size();
+        var entries = ids.subList(start, Math.min(ids.size(), start + layout.content().size())).stream()
                 .map(id -> new Entry(kind, id, configured.contains(id), applied.contains(id)))
                 .toList();
         return new Page(kind, page, last, entries);
@@ -159,7 +157,7 @@ final class PackMenu implements Listener {
 
     private void render(Player player, Page page) {
         var title = messages.component("packs.title").append(Component.text(" · ")).append(label(page.kind));
-        var session = new Session(page, title);
+        var session = new Session(page, title, layout.size());
         for (int i = 0; i < page.entries.size(); i++) {
             Entry entry = page.entries.get(i);
             boolean pending = entry.configuredDisabled != entry.appliedDisabled;
@@ -173,15 +171,15 @@ final class PackMenu implements Listener {
                 lore.add(messages.component("packs.keep-reimu").color(NamedTextColor.GRAY));
             }
             Material icon = pending ? Material.CLOCK : entry.appliedDisabled ? Material.GRAY_DYE : Material.LIME_DYE;
-            session.inventory.setItem(i, item(icon, Component.text(entry.id), lore));
+            session.inventory.setItem(layout.content().get(i), item(icon, Component.text(entry.id), lore));
         }
-        session.inventory.setItem(MODELS, item(Material.ARMOR_STAND, label(Kind.MODEL), List.of()));
-        session.inventory.setItem(SOUNDS, item(Material.NOTE_BLOCK, label(Kind.SOUND), List.of()));
+        session.inventory.setItem(layout.models(), item(Material.ARMOR_STAND, label(Kind.MODEL), List.of()));
+        session.inventory.setItem(layout.sounds(), item(Material.NOTE_BLOCK, label(Kind.SOUND), List.of()));
         if (page.number > 0) {
-            session.inventory.setItem(PREVIOUS, item(Material.ARROW, messages.component("packs.previous"), List.of()));
+            session.inventory.setItem(layout.previous(), item(Material.ARROW, messages.component("packs.previous"), List.of()));
         }
         if (page.number < page.last) {
-            session.inventory.setItem(NEXT, item(Material.ARROW, messages.component("packs.next"), List.of()));
+            session.inventory.setItem(layout.next(), item(Material.ARROW, messages.component("packs.next"), List.of()));
         }
         player.openInventory(session.inventory);
     }
