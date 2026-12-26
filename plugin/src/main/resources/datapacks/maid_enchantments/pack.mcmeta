@@ -2,6 +2,6 @@
   "pack": {
     "description": "MaidTalesCore built-in enchantments",
     "min_format": 101,
-    "max_format": 121
+    "max_format": 129
   }
 }

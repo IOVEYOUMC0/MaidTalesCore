@@ -57,12 +57,23 @@ tasks.test {
 
 tasks.jar {
     archiveBaseName = "MaidTalesCore"
+    archiveClassifier = "mc${pluginProps.getValue("apiVersion")}"
     // 所有调用方通过前置加载同一个类定义。
     for (module in listOf(":tlm-folia-api", ":tlm-paper-api", ":molang")) {
         val shared = project(module).tasks.named<Jar>("jar")
         dependsOn(shared)
         from(shared.map { zipTree(it.archiveFile) }) { exclude("META-INF/**") }
     }
+}
+
+// 保留默认版本的旧文件名，供本地资产检查和已有构建脚本使用。
+if (pluginProps["apiVersion"] == "26.3") {
+    val defaultJar = tasks.register<Copy>("defaultJar") {
+        from(tasks.jar.flatMap { it.archiveFile })
+        into(layout.buildDirectory.dir("libs"))
+        rename { "MaidTalesCore-${project.version}.jar" }
+    }
+    tasks.jar { finalizedBy(defaultJar) }
 }
 
 /*

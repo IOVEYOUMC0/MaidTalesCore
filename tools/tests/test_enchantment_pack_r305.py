@@ -12,8 +12,7 @@
 - 26.2：``data_major=107, data_minor=1``；26.1.2：``data_major=101, data_minor=1``。
 - 26.1.2/26.3 的 ``PackFormat$IntermediaryFormat`` 把 ``min_format`` 解到
   ``BOTTOM_CODEC``（缺省 minor=0）、``max_format`` 解到 ``TOP_CODEC``（缺省 minor=MAX），
-  所以 ``min_format=101`` 表示 101.0 起、``max_format=121`` 表示 121.* 止，覆盖
-  26.1.2~26.3 的全部已实测格式；FD 的 ``max_format=150`` 是对未来版本的上限猜测，本包不复制。
+  26.4 的 version.json 使用 data_major=129，故内置包范围覆盖 101..129。
 
 不启动服务器、不跑 Gradle；缺少 JDK 直接失败，不跳过。
 """
@@ -197,7 +196,7 @@ class EnchantmentPackIoExecutionTest(unittest.TestCase):
         self.run_case('fresh', self.source_v1, data=data)
         metadata = load_json(data / 'datapacks/maid_enchantments/pack.mcmeta')
         self.assertEqual({'description': 'MaidTalesCore built-in enchantments',
-                          'min_format': 88, 'max_format': 121}, metadata['pack'])
+                          'min_format': 88, 'max_format': 129}, metadata['pack'])
 
     def test_repeat_release_is_idempotent(self):
         self.run_case('same', self.source_v1)
@@ -277,10 +276,10 @@ class EnchantmentPackDataTest(unittest.TestCase):
     def test_pack_metadata_covers_supported_26x_versions(self):
         pack = load_json(PACK_RESOURCES / 'pack.mcmeta')['pack']
         self.assertNotIn('pack_format', pack, '26.x 应使用 min_format/max_format 范围')
-        # 本地 26.1.2/26.2/26.3 服务端 version.json 的 data_major 实测值。
+        # 对应 26.1.2 / 26.2 / 26.3 / 26.4 的 version.json。
         self.assertEqual(101, pack['min_format'])
-        self.assertEqual(121, pack['max_format'])
-        for version_major in (101, 107, 121):
+        self.assertEqual(129, pack['max_format'])
+        for version_major in (101, 107, 121, 129):
             self.assertLessEqual(pack['min_format'], version_major)
             self.assertGreaterEqual(pack['max_format'], version_major)
         self.assertTrue(str(pack.get('description', '')).strip())

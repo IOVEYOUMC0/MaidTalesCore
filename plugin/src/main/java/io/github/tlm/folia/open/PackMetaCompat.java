@@ -5,10 +5,8 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * 1.21.5~1.21.9 的数据包元数据兼容。
- *
- * <p>新版本数据包允许用 {@code min_format}/{@code max_format} 描述支持范围，而 1.21.5
- * 仍要求顶层 {@code pack_format}。这里只为旧版本重写这一份白名单文件，其余资源原样释放。</p>
+ * 1.21.5～1.21.8 按服务端使用单值 pack_format；从 1.21.9 起使用版本范围。
+ * 只为内置附魔包重写 pack.mcmeta，其余资源原样释放。
  */
 final class PackMetaCompat {
 
@@ -28,15 +26,22 @@ final class PackMetaCompat {
         }
         Matcher matcher = DESCRIPTION.matcher(text);
         String description = matcher.find() ? matcher.group(1) : "MaidTalesCore built-in data";
-        String compatible = legacyMetadata(minecraftVersion()) ? legacy(description) : modern(description);
+        String compatible = metadata(description, minecraftVersion());
         return compatible.getBytes(StandardCharsets.UTF_8);
     }
 
-    private static String legacy(String description) {
+    static String metadata(String description, String version) {
+        int format = switch (version == null ? "" : version) {
+            case "1.21.5" -> 71;
+            case "1.21.6" -> 80;
+            case "1.21.7", "1.21.8" -> 81;
+            default -> 0;
+        };
+        if (format == 0) return modern(description);
         return "{\n"
                 + "  \"pack\": {\n"
                 + "    \"description\": \"" + description + "\",\n"
-                + "    \"pack_format\": 71\n"
+                + "    \"pack_format\": " + format + "\n"
                 + "  }\n"
                 + "}\n";
     }
@@ -46,27 +51,9 @@ final class PackMetaCompat {
                 + "  \"pack\": {\n"
                 + "    \"description\": \"" + description + "\",\n"
                 + "    \"min_format\": 88,\n"
-                + "    \"max_format\": 121\n"
+                + "    \"max_format\": 129\n"
                 + "  }\n"
                 + "}\n";
-    }
-
-    private static boolean legacyMetadata(String version) {
-        if (version == null) {
-            return false;
-        }
-        if (!version.startsWith("1.21.")) {
-            return false;
-        }
-        String[] parts = version.split("\\.");
-        if (parts.length < 3) {
-            return false;
-        }
-        try {
-            return Integer.parseInt(parts[2]) < 10;
-        } catch (NumberFormatException ignored) {
-            return false;
-        }
     }
 
     private static String minecraftVersion() {

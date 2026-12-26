@@ -4,7 +4,17 @@
 
 ## 安装
 
-安装 CraftEngine、BetterModel 及同批的 `MaidTalesCore` 和 `MaidTales`。以本体的 [内容包锁](https://github.com/IOVEYOUMC0/MaidTales/blob/main/gradle/content-pack.lock.properties) 确认前置提交，按服务端 Minecraft 版本选取本体构建。26.x 使用 Java 25。替换插件前完整停服，替换后完整重启。首次安装后再重启一次，让 CraftEngine 和 BetterModel 读取生成资源。
+安装 CraftEngine、BetterModel 及同批的 `MaidTalesCore` 和 `MaidTales`。以本体的 [内容包锁](https://github.com/IOVEYOUMC0/MaidTales/blob/main/gradle/content-pack.lock.properties) 确认前置提交，按服务端版本选取文件名中 `-mc` 后缀相同的一对 JAR。替换插件前完整停服，替换后完整重启。首次安装后再重启一次，让 CraftEngine 和 BetterModel 读取生成资源。
+
+| Minecraft | Paper API 构建参数 | 插件字节码 |
+| --- | --- | --- |
+| 26.4 | `26.4.build.71-alpha` | Java 25 |
+| 26.3（默认） | `26.3.build.175-stable` | Java 25 |
+| 26.2 | `26.2.build.135-stable` | Java 25 |
+| 26.1.2 | `26.1.2.build.74-stable` | Java 25 |
+| 1.21.5～1.21.11（逐版构建） | `<MC>-R0.1-SNAPSHOT` | Java 21 |
+
+前置用 JDK 25 构建。运行时还要满足 CraftEngine 和 BetterModel 各自的版本要求，BetterModel 3.8.0 的 Paper 插件需要 Java 25。在 Paper 26.4-71 上，BetterModel 3.8.0 无法启用，隔离服使用的是 3.10.0-SNAPSHOT-566 开发版。以上为构建目标，未逐版完成 Paper 和 Folia 实机验收。
 
 | 内容 | 服务器路径 |
 | --- | --- |
@@ -52,12 +62,13 @@ var keys = service.workstationProviders();
 ```sh
 sh gradlew :tlm-folia-api:jar :tlm-paper-api:jar :molang:jar
 sh gradlew :plugin:jar
+sh gradlew :plugin:jar check -PmcVersion=26.4 -PpaperApiVersion=26.4.build.71-alpha
 sh gradlew check
 python -m unittest discover -s tools/tests
 ```
 
 - 编译共享接口和运行时无需准备上游模组资源。Gradle 组为 `io.github.tlm.folia`，三个模块为纯 Java 接口 `tlm-folia-api`、Paper 接口 `tlm-paper-api` 和表达式运行时 `molang`。前置插件成品包含三者。
-- 构建前置 JAR 需要同级的 `TouhouLittleMaid-26.1-gizmo_fix_26.2` 原模组源码目录。也可用 `-PtlmSource=<模型包根目录>` 指向 [gradle.properties](gradle.properties) 中所示的 `touhou_little_maid-1.0.0` 目录，包含默认模型及 `assets/littlemaid_peco/sounds/maid/` 音频。成品位于 `plugin/build/libs/MaidTalesCore-<version>.jar`。
+- 构建前置 JAR 需要同级的 `TouhouLittleMaid-26.1-gizmo_fix_26.2` 原模组源码目录。也可用 `-PtlmSource=<模型包根目录>` 指向 [gradle.properties](gradle.properties) 中所示的 `touhou_little_maid-1.0.0` 目录，包含默认模型及 `assets/littlemaid_peco/sounds/maid/` 音频。成品位于 `plugin/build/libs/MaidTalesCore-<version>-mc<MC>.jar`。默认 26.3 还会生成无后缀副本供旧脚本读取，只安装一份。
 - `check` 的模型清单验证还需 Python 和本体的 `tools/check_model_manifest.py`。支持与本体同级检出或放在本体的 `Reference/` 下，其他路径通过 `-PmaidTalesRoot=<本体仓库根目录>` 指定。
 - 协议和运行时路径见 [TLMContentContract](api/src/main/java/io/github/tlm/folia/api/TLMContentContract.java)。模型转换用法见 [转换器说明](converter/README.md)。
 
