@@ -1,6 +1,6 @@
 # MaidTalesCore
 
-[MaidTales](https://github.com/IOVEYOUMC0/MaidTales) 的 Paper / Folia 前置插件。它提供共享 API、资源安装器、模型和音效包管理、中国象棋及国际象棋服务。游戏逻辑由本体运行。项目基于 Touhou Little Maid，素材、代码和手绘 GUI 图片分别授权。
+[MaidTales](https://github.com/IOVEYOUMC0/MaidTales) 的 Paper / Folia 前置插件。它提供共享 API、资源安装器、模型和音效包管理、中国象棋及国际象棋服务。游戏逻辑由本体运行。项目基于车万女仆（Touhou Little Maid），素材、代码和手绘 GUI 图片分别授权。
 
 ## 安装
 
